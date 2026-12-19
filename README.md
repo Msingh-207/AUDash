@@ -1,10 +1,6 @@
 # AUDash
 
-<<<<<<< HEAD
-AUDash is a timetable app for students at **Dr. B.R. Ambedkar University Delhi,Kashmere Gate (AUD-KG)**. Pick your semester and subjects once, and it shows your classes for each day, with times and rooms.
-=======
-AUDash is a timetable app for students at **Dr. B.R. Ambedkar University Delhi (AUD)**. Pick your semester and subjects once, and it shows your classes for each day, with times and rooms.
->>>>>>> aaa52fe39ce4f4502d2fe41fa9add63bbc0a5ded
+AUDash is a timetable app for students at **Dr. B.R. Ambedkar University Delhi, Kashmere Gate (AUD-KG)**. Pick your semester and subjects once, and it shows your classes for each day, with times and rooms.
 
 ## Features
 
