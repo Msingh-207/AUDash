@@ -5,6 +5,8 @@ const KEYS = {
   timetable: 'cachedTimetableData',
 }
 
+const EVEN_SEMESTERS = new Set([2, 4, 6, 8])
+
 function read(key, parse = true) {
   try {
     const raw = localStorage.getItem(key)
@@ -25,7 +27,19 @@ function write(key, value) {
 
 export const loadSemester = () => {
   const sem = read(KEYS.semester, false)
-  return sem ? parseInt(sem, 10) : null
+  const n = sem ? parseInt(sem, 10) : null
+  if (n && !EVEN_SEMESTERS.has(n)) {
+    // Odd-semester choices no longer match this timetable.
+    try {
+      localStorage.removeItem(KEYS.semester)
+      localStorage.removeItem(KEYS.subjects)
+      localStorage.removeItem(KEYS.timetable)
+    } catch {
+      // storage unavailable
+    }
+    return null
+  }
+  return n
 }
 export const saveSemester = (sem) => write(KEYS.semester, String(sem))
 export const loadSubjects = () => read(KEYS.subjects) ?? []

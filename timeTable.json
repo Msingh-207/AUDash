@@ -1,689 +1,906 @@
 [
   {
     "day": "Monday",
-    "subject": "Introduction to Research Methods",
-    "courseCode": "EN216",
+    "subject": "EN219",
+    "courseCode": "EN219",
     "time": "9-11",
     "room": "305"
   },
   {
     "day": "Monday",
-    "subject": "Calculus",
-    "courseCode": "MA502",
+    "subject": "Mathematical Methods of Economics - 1 A",
+    "courseCode": "EC103",
     "time": "9-11",
     "room": "CR-1"
   },
   {
     "day": "Monday",
-    "subject": "Numerical Analysis",
-    "courseCode": "MA504",
+    "subject": "Reading and Writing Sociology",
+    "courseCode": "SC802",
     "time": "9-11",
     "room": "WS-2B"
   },
   {
     "day": "Monday",
-    "subject": "Introduction to Indian Art and Architecture",
-    "courseCode": "HS435",
+    "subject": "Research Methods B",
+    "courseCode": "PO613",
     "time": "9-11",
     "room": "CR-3"
   },
   {
     "day": "Monday",
-    "subject": "Conceptualising Rural and Urban Societies",
-    "courseCode": "SC804",
+    "subject": "Literatures of the Renaissance B",
+    "courseCode": "EN202",
     "time": "9-11",
     "room": "CR-4"
   },
   {
     "day": "Monday",
-    "subject": "Sociological Theory-I",
-    "courseCode": "SC810",
+    "subject": "PS737",
+    "courseCode": "PS737",
+    "time": "9-11",
+    "room": "CR-5"
+  },
+  {
+    "day": "Monday",
+    "subject": "Literatures of the Renaissance A",
+    "courseCode": "EN202",
+    "time": "9-11",
+    "room": "CR-10"
+  },
+  {
+    "day": "Monday",
+    "subject": "Decolonisation in History",
+    "courseCode": "HS434",
     "time": "9-11",
     "room": "CR-6"
   },
   {
     "day": "Monday",
-    "subject": "Language, Learning, and the Learner",
-    "courseCode": "ENM001",
+    "subject": "SC818",
+    "courseCode": "SC818",
+    "time": "9-11",
+    "room": "WS-1A"
+  },
+  {
+    "day": "Monday",
+    "subject": "Probabilty and Statistics",
+    "courseCode": "MA507",
+    "time": "9-11",
+    "room": "SSR-1"
+  },
+  {
+    "day": "Monday",
+    "subject": "PO637",
+    "courseCode": "PO637",
+    "time": "9-11",
+    "room": "SSR-2"
+  },
+  {
+    "day": "Monday",
+    "subject": "Mathematical Methods of Economics - 1 B",
+    "courseCode": "EC103",
+    "time": "9-11",
+    "room": "SSR-3"
+  },
+  {
+    "day": "Monday",
+    "subject": "Masculinities: Some critical sites",
+    "courseCode": "GE006",
     "time": "9-11",
     "room": "N-4"
   },
   {
     "day": "Monday",
-    "subject": "Psychology for India A",
-    "courseCode": "PS710",
+    "subject": "Research Methods A",
+    "courseCode": "PO613",
     "time": "9-11",
-    "room": "NL-2"
+    "room": "N-5"
   },
   {
     "day": "Monday",
-    "subject": "Psychology for India B",
-    "courseCode": "PS710",
+    "subject": "Understanding Abnormality A",
+    "courseCode": "PS709",
     "time": "9-11",
     "room": "CR-11"
   },
   {
     "day": "Monday",
-    "subject": "Modern India",
-    "courseCode": "HS410",
+    "subject": "Understanding Abnormality B",
+    "courseCode": "PS709",
+    "time": "9-11",
+    "room": "301"
+  },
+  {
+    "day": "Monday",
+    "subject": "Number Theory and Cryptography Lab/Tutorial",
+    "courseCode": "MA515",
+    "time": "9-11",
+    "room": "Lab-58"
+  },
+  {
+    "day": "Monday",
+    "subject": "MA548 Tutorial",
+    "courseCode": "MA548",
+    "time": "10-11",
+    "room": "71B"
+  },
+  {
+    "day": "Monday",
+    "subject": "EN239",
+    "courseCode": "EN239",
     "time": "11-1",
     "room": "305"
   },
   {
     "day": "Monday",
-    "subject": "Statistical Methods for Economics A",
-    "courseCode": "EC104",
+    "subject": "HS439",
+    "courseCode": "HS439",
+    "time": "11-1",
+    "room": "71F"
+  },
+  {
+    "day": "Monday",
+    "subject": "Folk, Oral, Indigenous, Popular Cultures",
+    "courseCode": "EN207",
     "time": "11-1",
     "room": "CR-1"
   },
   {
     "day": "Monday",
-    "subject": "Marriage, Kinship and Family Forms",
-    "courseCode": "SC805",
+    "subject": "Econometrics-I",
+    "courseCode": "EC109",
+    "time": "11-1",
+    "room": "WS-2B"
+  },
+  {
+    "day": "Monday",
+    "subject": "Gender and Society",
+    "courseCode": "SC809",
     "time": "11-1",
     "room": "CR-3"
   },
   {
     "day": "Monday",
-    "subject": "Psychosocial Perspectives in Education",
-    "courseCode": "PS734",
+    "subject": "Politics in India B",
+    "courseCode": "PO603",
     "time": "11-1",
     "room": "CR-4"
   },
   {
     "day": "Monday",
-    "subject": "Mathematics for Economics",
-    "courseCode": "EC101",
+    "subject": "Algebra I",
+    "courseCode": "MA503",
     "time": "11-1",
     "room": "CR-5"
   },
   {
     "day": "Monday",
-    "subject": "‘Methods and Techniques in Sociology’",
-    "courseCode": "SC815",
+    "subject": "Modern Movements in Arts",
+    "courseCode": "EN234",
     "time": "11-1",
     "room": "CR-6"
   },
   {
     "day": "Monday",
-    "subject": "Literatures of the Indian Subcontinent A",
-    "courseCode": "EN201",
+    "subject": "Counselling",
+    "courseCode": "PS713",
+    "time": "11-1",
+    "room": "WS-1A"
+  },
+  {
+    "day": "Monday",
+    "subject": "Experiments in Psychology B",
+    "courseCode": "PS708",
     "time": "11-1",
     "room": "SSR-1"
   },
   {
     "day": "Monday",
-    "subject": "Literatures of the Indian Subcontinent B",
-    "courseCode": "EN201",
+    "subject": "Politics in India C",
+    "courseCode": "PO603",
     "time": "11-1",
     "room": "SSR-2"
   },
   {
     "day": "Monday",
-    "subject": "Colonialism and Nationalism in India A",
-    "courseCode": "PO631",
+    "subject": "Number Theory and Cryptography",
+    "courseCode": "MA515",
     "time": "11-1",
     "room": "SSR-3"
   },
   {
     "day": "Monday",
-    "subject": "Medieval World",
-    "courseCode": "HS405",
+    "subject": "Experiments in Psychology A",
+    "courseCode": "PS708",
     "time": "11-1",
     "room": "N-4"
   },
   {
     "day": "Monday",
-    "subject": "Development Economics",
-    "courseCode": "EC112",
+    "subject": "Politics in India A",
+    "courseCode": "PO603",
     "time": "11-1",
     "room": "N-5"
   },
   {
     "day": "Monday",
-    "subject": "Understanding Self and Personality B",
-    "courseCode": "PS701",
-    "time": "11-1",
-    "room": "NL-2"
-  },
-  {
-    "day": "Monday",
-    "subject": "Introduction to Sociological Concepts and Thinkers",
-    "courseCode": "SC819",
+    "subject": "Early India",
+    "courseCode": "HS403",
     "time": "11-1",
     "room": "CR-11"
   },
   {
     "day": "Monday",
-    "subject": "Understanding Self and Personality A",
-    "courseCode": "PS701",
+    "subject": "History of Psychology A",
+    "courseCode": "PS703",
+    "time": "11-1",
+    "room": "NL-2"
+  },
+  {
+    "day": "Monday",
+    "subject": "EC137",
+    "courseCode": "EC137",
     "time": "11-1",
     "room": "301"
   },
   {
     "day": "Monday",
-    "subject": "Delhi in History",
-    "courseCode": "HS406",
+    "subject": "Written for Children and Young Adult",
+    "courseCode": "EN233",
     "time": "1.30-3.30",
     "room": "305"
   },
   {
     "day": "Monday",
-    "subject": "Public Economics: Theory and Policy",
-    "courseCode": "EC111",
+    "subject": "MA548",
+    "courseCode": "MA548",
+    "time": "1.30-3.30",
+    "room": "71B"
+  },
+  {
+    "day": "Monday",
+    "subject": "Algebra III",
+    "courseCode": "MA509",
+    "time": "1.30-3.30",
+    "room": "71F"
+  },
+  {
+    "day": "Monday",
+    "subject": "Introduction to Gender",
+    "courseCode": "AE041",
     "time": "1.30-3.30",
     "room": "CR-1"
   },
   {
     "day": "Monday",
-    "subject": "Algebra II",
-    "courseCode": "MA506",
+    "subject": "Introduction to the Social Sciences and Humanities",
+    "courseCode": "AE042",
     "time": "1.30-3.30",
     "room": "WS-2B"
   },
   {
     "day": "Monday",
-    "subject": "Macroeconomics-1 B",
-    "courseCode": "EC106",
+    "subject": "EC114",
+    "courseCode": "EC114",
     "time": "1.30-3.30",
     "room": "CR-3"
   },
   {
     "day": "Monday",
-    "subject": "Ordinary Differential Equations",
-    "courseCode": "MA510",
+    "subject": "Sahitya Aur Cinema",
+    "courseCode": "AE048",
     "time": "1.30-3.30",
     "room": "CR-4"
   },
   {
     "day": "Monday",
-    "subject": "Statistics for Economics",
-    "courseCode": "EC102",
+    "subject": "Linear Optimization and Application",
+    "courseCode": "MA511",
     "time": "1.30-3.30",
     "room": "CR-5"
   },
   {
     "day": "Monday",
-    "subject": "School, Schooling and Education",
-    "courseCode": "GE913",
+    "subject": "Sociological Theory II",
+    "courseCode": "SC812",
+    "time": "1.30-3.30",
+    "room": "CR-10"
+  },
+  {
+    "day": "Monday",
+    "subject": "EN240",
+    "courseCode": "EN240",
     "time": "1.30-3.30",
     "room": "CR-6"
   },
   {
     "day": "Monday",
-    "subject": "Bhartiya katha Sahitya evam anya Gadya Vidhayen (GE Hindi)",
-    "courseCode": "GE310",
+    "subject": "GE305",
+    "courseCode": "GE305",
     "time": "1.30-3.30",
     "room": "WS-1A"
   },
   {
     "day": "Monday",
-    "subject": "Feminism: Theory and Practice A",
-    "courseCode": "GE001",
+    "subject": "Quantative Methods",
+    "courseCode": "AE046",
     "time": "1.30-3.30",
-    "room": "N-4"
-  },
-  {
-    "day": "Monday",
-    "subject": "Feminism: Theory and Practice B",
-    "courseCode": "GE001",
-    "time": "1.30-3.30",
-    "room": "N-5"
-  },
-  {
-    "day": "Monday",
-    "subject": "Research Methods in Economics",
-    "courseCode": "EC121",
-    "time": "1.30-3.30",
-    "room": "NL-2"
-  },
-  {
-    "day": "Monday",
-    "subject": "Understanding the Past: Myths, Epics, Chronicles and Histories",
-    "courseCode": "HS401",
-    "time": "1.30-3.30",
-    "room": "CR-11"
-  },
-  {
-    "day": "Monday",
-    "subject": "Introduction to Cultural studies",
-    "courseCode": "EN238",
-    "time": "1.30-3.30",
-    "room": "301"
-  },
-  {
-    "day": "Monday",
-    "subject": "Cyber Security",
-    "courseCode": "MA561",
-    "time": "3.30-5.30",
-    "room": "CR-1"
-  },
-  {
-    "day": "Monday",
-    "subject": "International trade",
-    "courseCode": "EC115",
-    "time": "3.30-5.30",
-    "room": "CR-3"
-  },
-  {
-    "day": "Monday",
-    "subject": "Gendered Lives in Performance",
-    "courseCode": "GE004",
-    "time": "3.30-5.30",
-    "room": "CR-4"
-  },
-  {
-    "day": "Monday",
-    "subject": "Issues of Gender in Indian Literary Texts",
-    "courseCode": "EN232",
-    "time": "3.30-5.30",
-    "room": "CR-5"
-  },
-  {
-    "day": "Monday",
-    "subject": "Economy and Society",
-    "courseCode": "SC835",
-    "time": "3.30-5.30",
-    "room": "CR-6"
-  },
-  {
-    "day": "Monday",
-    "subject": "Protests, Resistance and Movements in Colonial India",
-    "courseCode": "HS436",
-    "time": "3.30-5.30",
-    "room": "WS-1A"
-  },
-  {
-    "day": "Monday",
-    "subject": "Colonialism and Nationalism in India B",
-    "courseCode": "PO631",
-    "time": "3.30-5.30",
-    "room": "N-5"
-  },
-  {
-    "day": "Monday",
-    "subject": "Ancient Societies",
-    "courseCode": "HS402",
-    "time": "3.30-5.30",
-    "room": "CR-11"
-  },
-  {
-    "day": "Monday",
-    "subject": "Bidhan MA Course",
-    "courseCode": "Bidhan MA Course",
-    "time": "3.30-5.30",
-    "room": "301"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "Western Political Thought A",
-    "courseCode": "PO604",
-    "time": "9-11",
-    "room": "305"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "Theories of Marginality",
-    "courseCode": "EN215",
-    "time": "9-11",
-    "room": "CR-1"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "English for Academic Purposes C",
-    "courseCode": "AE001",
-    "time": "9-11",
-    "room": "CR-3"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "Modernism",
-    "courseCode": "EN210",
-    "time": "9-11",
-    "room": "CR-4"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "English for Academic Purposes A",
-    "courseCode": "AE001",
-    "time": "9-11",
-    "room": "CR-5"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "English for Academic Purposes B",
-    "courseCode": "AE001",
-    "time": "9-11",
-    "room": "CR-6"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "English Proficiency Course",
-    "courseCode": "SE001",
-    "time": "9-11",
     "room": "SSR-1"
   },
   {
-    "day": "Tuesday",
-    "subject": "English for Academic Purposes D",
-    "courseCode": "AE001",
-    "time": "9-11",
+    "day": "Monday",
+    "subject": "Environment: Issues and Challenges C",
+    "courseCode": "AE009",
+    "time": "1.30-3.30",
+    "room": "SSR-3"
+  },
+  {
+    "day": "Monday",
+    "subject": "PS717",
+    "courseCode": "PS717",
+    "time": "1.30-3.30",
     "room": "N-4"
   },
   {
-    "day": "Tuesday",
-    "subject": "Statistical Methods for Economics B",
-    "courseCode": "EC104",
-    "time": "9-11",
+    "day": "Monday",
+    "subject": "MA550",
+    "courseCode": "MA550",
+    "time": "1.30-3.30",
     "room": "N-5"
   },
   {
-    "day": "Tuesday",
-    "subject": "Western Political Thought B",
-    "courseCode": "PO604",
-    "time": "9-11",
-    "room": "NL-2"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "The Epic B",
-    "courseCode": "EN204",
-    "time": "9-11",
+    "day": "Monday",
+    "subject": "Environment: Issues and Challenges A",
+    "courseCode": "AE009",
+    "time": "1.30-3.30",
     "room": "CR-11"
   },
   {
-    "day": "Tuesday",
-    "subject": "The Epic A",
-    "courseCode": "EN204",
-    "time": "9-11",
+    "day": "Monday",
+    "subject": "Environment: Issues and Challenges B",
+    "courseCode": "AE009",
+    "time": "1.30-3.30",
+    "room": "NL-2"
+  },
+  {
+    "day": "Monday",
+    "subject": "Written for Children and Young Adult",
+    "courseCode": "EN233",
+    "time": "1.30-3.30",
+    "room": "301"
+  },
+  {
+    "day": "Monday",
+    "subject": "Algebra I Tutorial",
+    "courseCode": "MA503",
+    "time": "3.30-4.30",
+    "room": "71B"
+  },
+  {
+    "day": "Monday",
+    "subject": "Advanced Algebra Tutorial",
+    "courseCode": "MA539",
+    "time": "3.30-4.30",
+    "room": "71F"
+  },
+  {
+    "day": "Monday",
+    "subject": "Analysis III Tutorial",
+    "courseCode": "MA508",
+    "time": "3.30-4.30",
+    "room": "CR-3"
+  },
+  {
+    "day": "Monday",
+    "subject": "Wars and Revolutions in Twentieth Century",
+    "courseCode": "HS413",
+    "time": "3.30-5.30",
+    "room": "CR-10"
+  },
+  {
+    "day": "Monday",
+    "subject": "Quantative Methods Tutorial",
+    "courseCode": "AE046",
+    "time": "3.30-5.30",
+    "room": "SSR-1"
+  },
+  {
+    "day": "Monday",
+    "subject": "English for Academic Purposes B",
+    "courseCode": "AE001",
+    "time": "3.30-5.30",
+    "room": "N-4"
+  },
+  {
+    "day": "Monday",
+    "subject": "English for Academic Purposes C",
+    "courseCode": "AE001",
+    "time": "3.30-5.30",
+    "room": "N-5"
+  },
+  {
+    "day": "Monday",
+    "subject": "English for Academic Purposes A",
+    "courseCode": "AE001",
+    "time": "3.30-5.30",
+    "room": "NL-2"
+  },
+  {
+    "day": "Monday",
+    "subject": "English for Academic Purposes D",
+    "courseCode": "AE001",
+    "time": "3.30-5.30",
     "room": "301"
   },
   {
     "day": "Tuesday",
-    "subject": "Hindi (Vyaharik / Madhyamik) A",
-    "courseCode": "AE006",
-    "time": "11-1",
+    "subject": "SC838",
+    "courseCode": "SC838",
+    "time": "9-11",
     "room": "305"
   },
   {
     "day": "Tuesday",
-    "subject": "Advanced Analysis",
-    "courseCode": "MA540",
-    "time": "11-12",
+    "subject": "Partial Differetial Equations",
+    "courseCode": "MA542",
+    "time": "9-11",
     "room": "71B"
   },
   {
     "day": "Tuesday",
-    "subject": "Microeconomics-1 A",
-    "courseCode": "EC105",
+    "subject": "MA550 Tutorial",
+    "courseCode": "MA550",
+    "time": "9-11",
+    "room": "71F"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "The Romantic Age B",
+    "courseCode": "EN203",
+    "time": "9-11",
+    "room": "CR-1"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Analysis I",
+    "courseCode": "MA502",
+    "time": "9-11",
+    "room": "WS-2B"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "The Romantic Age A",
+    "courseCode": "EN203",
+    "time": "9-11",
+    "room": "CR-3"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Academic Reading and Writing for Sociology",
+    "courseCode": "SC813",
+    "time": "9-11",
+    "room": "CR-4"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Critical Developmental Psychology",
+    "courseCode": "PS733",
+    "time": "9-11",
+    "room": "CR-5"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "International Governance and Institutions A",
+    "courseCode": "PO612",
+    "time": "9-11",
+    "room": "CR-10"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "International Relations B",
+    "courseCode": "PO608",
+    "time": "9-11",
+    "room": "CR-6"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "International Relations A",
+    "courseCode": "PO608",
+    "time": "9-11",
+    "room": "WS-1A"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Understanding Poetry",
+    "courseCode": "EN209",
+    "time": "9-11",
+    "room": "SSR-1"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Literary Translation in India: Process, Poetics and Politics",
+    "courseCode": "EN235",
+    "time": "9-11",
+    "room": "SSR-2"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "International Governance and Institutions B",
+    "courseCode": "PO612",
+    "time": "9-11",
+    "room": "SSR-3"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "HS438",
+    "courseCode": "HS438",
+    "time": "9-11",
+    "room": "N-4"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Issues in Social Policy",
+    "courseCode": "EC135",
+    "time": "9-11",
+    "room": "N-5"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "The Romantic Age",
+    "courseCode": "EN203",
+    "time": "9-11",
+    "room": "CR-11"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Human Cognition A",
+    "courseCode": "PS702",
+    "time": "9-11",
+    "room": "NL-2"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Human Cognition B",
+    "courseCode": "PS702",
+    "time": "9-11",
+    "room": "301"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "SC816",
+    "courseCode": "SC816",
+    "time": "11-1",
+    "room": "305"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Advanced Algebra",
+    "courseCode": "MA539",
+    "time": "11-1",
+    "room": "71A"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Analysis III",
+    "courseCode": "MA508",
+    "time": "11-1",
+    "room": "71B"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "EN217",
+    "courseCode": "EN217",
     "time": "11-1",
     "room": "CR-1"
   },
   {
     "day": "Tuesday",
-    "subject": "Analysis II",
-    "courseCode": "MA505",
+    "subject": "PO616",
+    "courseCode": "PO616",
     "time": "11-1",
     "room": "WS-2B"
   },
   {
     "day": "Tuesday",
-    "subject": "Money, Banking and Finance",
-    "courseCode": "EC131",
+    "subject": "Religion and Society",
+    "courseCode": "SC808",
     "time": "11-1",
     "room": "CR-3"
   },
   {
     "day": "Tuesday",
-    "subject": "Reading Crime Fiction",
-    "courseCode": "EN237",
+    "subject": "PS738",
+    "courseCode": "PS738",
     "time": "11-1",
     "room": "CR-4"
   },
   {
     "day": "Tuesday",
-    "subject": "India's Foreign Policy B",
-    "courseCode": "PO610",
+    "subject": "EC114",
+    "courseCode": "EC114",
     "time": "11-1",
     "room": "CR-5"
   },
   {
     "day": "Tuesday",
-    "subject": "Reading and Academic Writing in Historical Study",
-    "courseCode": "HS414",
+    "subject": "HS415",
+    "courseCode": "HS415",
+    "time": "11-1",
+    "room": "CR-10"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Genres of Fiction",
+    "courseCode": "EN208",
     "time": "11-1",
     "room": "CR-6"
   },
   {
     "day": "Tuesday",
-    "subject": "Modern and Post Modern World",
-    "courseCode": "HS411",
+    "subject": "Psychological Testing",
+    "courseCode": "PS712",
     "time": "11-1",
     "room": "WS-1A"
   },
   {
     "day": "Tuesday",
-    "subject": "Hindi (Vyaharik / Madhyamik) B",
-    "courseCode": "AE006",
+    "subject": "Microeconomics-II",
+    "courseCode": "EC107",
     "time": "11-1",
     "room": "SSR-1"
   },
   {
     "day": "Tuesday",
-    "subject": "Hindi (Vyaharik / Madhyamik) C",
-    "courseCode": "AE006",
+    "subject": "EC142",
+    "courseCode": "EC142",
     "time": "11-1",
     "room": "SSR-2"
   },
   {
     "day": "Tuesday",
-    "subject": "Hindi (Vyaharik / Madhyamik) D",
-    "courseCode": "AE006",
+    "subject": "GE015",
+    "courseCode": "GE015",
     "time": "11-1",
     "room": "SSR-3"
   },
   {
     "day": "Tuesday",
-    "subject": "India's Foreign Policy A",
-    "courseCode": "PO610",
+    "subject": "Literature and Cinema",
+    "courseCode": "EN212",
+    "time": "11-1",
+    "room": "N-4"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Indian Political Thought",
+    "courseCode": "PO607",
     "time": "11-1",
     "room": "N-5"
   },
   {
     "day": "Tuesday",
-    "subject": "Introduction to Drama A",
-    "courseCode": "EN206",
-    "time": "11-1",
-    "room": "NL-2"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "Introduction to Drama B",
-    "courseCode": "EN206",
+    "subject": "Ancient Societies",
+    "courseCode": "HS402",
     "time": "11-1",
     "room": "CR-11"
   },
   {
     "day": "Tuesday",
-    "subject": "Hindi (Vyaharik / Madhyamik)",
-    "courseCode": "AE007",
+    "subject": "GE009 A",
+    "courseCode": "GE009",
+    "time": "11-1",
+    "room": "NL-2"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "GE009 B",
+    "courseCode": "GE009",
     "time": "11-1",
     "room": "301"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "Advanced Analysis",
-    "courseCode": "MA540",
-    "time": "11-12",
-    "room": "Lab-58"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "Comparative Government and Politics A",
-    "courseCode": "PO606",
-    "time": "1.30-3.30",
-    "room": "305"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "Introduction to Global International Relations: Non- Western Perspective",
-    "courseCode": "PO614",
-    "time": "1.30-3.30",
-    "room": "CR-1"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "Introduction to Mathematical Thinking",
-    "courseCode": "MA501",
-    "time": "1.30-3.30",
-    "room": "WS-2B"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "MA English Structure and Practice",
-    "courseCode": "MA English Structure and Practice",
-    "time": "1.30-3.30",
-    "room": "CR-3"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "Comparative Government and Politics B",
-    "courseCode": "PO606",
-    "time": "1.30-3.30",
-    "room": "CR-4"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "Sociology of Work",
-    "courseCode": "SC831",
-    "time": "1.30-3.30",
-    "room": "CR-5"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "Mathematical Modelling",
-    "courseCode": "MA541",
-    "time": "1.30-3.30",
-    "room": "CR-6"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "Literary Theory",
-    "courseCode": "EN211",
-    "time": "1.30-3.30",
-    "room": "WS-1A"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "IASTN",
-    "courseCode": "SE008",
-    "time": "1.30-3.30",
-    "room": "SSR-1"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "Theories and Methods in the Study of History",
-    "courseCode": "HS437",
-    "time": "1.30-3.30",
-    "room": "N-4"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "Microeconomics-1 B",
-    "courseCode": "EC105",
-    "time": "1:30-3:30",
-    "room": "301/N-5"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "Community Mental Health",
-    "courseCode": "PS715",
-    "time": "1.30-3.30",
-    "room": "NL-2"
   },
   {
     "day": "Tuesday",
     "subject": "Sociology of India",
     "courseCode": "SC803",
+    "time": "11-1",
+    "room": "308"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Sahitya Ki Samajh",
+    "courseCode": "AE049",
+    "time": "1.30-3.30",
+    "room": "305"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "EN242",
+    "courseCode": "EN242",
+    "time": "1.30-3.30",
+    "room": "71B"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "PS719",
+    "courseCode": "PS719",
+    "time": "1.30-3.30",
+    "room": "71F"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Principles of Macroeconomic A",
+    "courseCode": "EC102",
+    "time": "1.30-3.30",
+    "room": "CR-1"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "PO639",
+    "courseCode": "PO639",
+    "time": "1.30-3.30",
+    "room": "WS-2B"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Social and Political Movements in Contemporary India A",
+    "courseCode": "PO633",
+    "time": "1.30-3.30",
+    "room": "CR-3"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Social and Political Movements in Contemporary India B",
+    "courseCode": "PO633",
+    "time": "1.30-3.30",
+    "room": "CR-4"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "SC837",
+    "courseCode": "SC837",
+    "time": "1.30-3.30",
+    "room": "CR-5"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Approaches and Theories of Language Learning",
+    "courseCode": "SE006",
+    "time": "1.30-3.30",
+    "room": "CR-10"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "EC116",
+    "courseCode": "EC116",
+    "time": "1.30-3.30",
+    "room": "CR-6"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "MA562",
+    "courseCode": "MA562",
+    "time": "1.30-3.30",
+    "room": "WS-1A"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Monetary Economics",
+    "courseCode": "EC136",
+    "time": "1.30-3.30",
+    "room": "SSR-1"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Postcolonial Literatures",
+    "courseCode": "EN213",
+    "time": "1.30-3.30",
+    "room": "SSR-2"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Indian Constitution C",
+    "courseCode": "PO602",
+    "time": "1.30-3.30",
+    "room": "SSR-3"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Indian Constitution A",
+    "courseCode": "PO602",
+    "time": "1.30-3.30",
+    "room": "N-4"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "HS439",
+    "courseCode": "HS439",
+    "time": "1.30-3.30",
+    "room": "N-5"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Indian Constitution B",
+    "courseCode": "PO602",
     "time": "1.30-3.30",
     "room": "CR-11"
   },
   {
     "day": "Tuesday",
-    "subject": "Understanding love from psychosocial perspectives",
-    "courseCode": "PS735",
-    "time": "3.30-5.30",
-    "room": "305"
+    "subject": "Understanding Childhood A",
+    "courseCode": "PS707",
+    "time": "1.30-3.30",
+    "room": "NL-2"
   },
   {
     "day": "Tuesday",
-    "subject": "Party Politics in India",
-    "courseCode": "PO632",
-    "time": "3.30-5.30",
-    "room": "CR-1"
+    "subject": "Understanding Childhood B",
+    "courseCode": "PS707",
+    "time": "1.30-3.30",
+    "room": "301"
   },
   {
     "day": "Tuesday",
-    "subject": "Indian and World Literatures",
-    "courseCode": "EN231",
-    "time": "3.30-5.30",
-    "room": "WS-2B"
+    "subject": "The Romantic Age",
+    "courseCode": "EN203",
+    "time": "1.30-3.30",
+    "room": "308"
   },
   {
     "day": "Tuesday",
-    "subject": "Research Methods for Political Science",
-    "courseCode": "PO615",
-    "time": "3.30-5.30",
-    "room": "CR-3"
+    "subject": "Probabilty and Statistics",
+    "courseCode": "MA507",
+    "time": "1.30-3.30",
+    "room": "Lab-58"
   },
   {
     "day": "Tuesday",
-    "subject": "Social Movements",
-    "courseCode": "SC811",
-    "time": "3.30-5.30",
-    "room": "CR-5"
+    "subject": "Analysis I Tutorial",
+    "courseCode": "MA502",
+    "time": "3.30-4.30",
+    "room": "71B"
   },
   {
     "day": "Tuesday",
-    "subject": "Economics of Regulation",
-    "courseCode": "EC138",
+    "subject": "Academic Reading and Writing for Sociology",
+    "courseCode": "SC813",
+    "time": "3.30-5.30",
+    "room": "CR-10"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "EC123",
+    "courseCode": "EC123",
     "time": "3.30-5.30",
     "room": "CR-6"
   },
   {
     "day": "Tuesday",
-    "subject": "Histories of Caste: Hierarchy, Identity and Resistance in South Asia",
-    "courseCode": "HS433",
-    "time": "3.30-5.30",
-    "room": "WS-1A"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "Environment: Issues and Challenges (EIC) A",
-    "courseCode": "AE009",
-    "time": "3.30-5.30",
-    "room": "SSR-1"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "Environment: Issues and Challenges (EIC) B",
-    "courseCode": "AE009",
+    "subject": "Aarambhik Hindi Bhasha",
+    "courseCode": "AE008",
     "time": "3.30-5.30",
     "room": "SSR-2"
   },
   {
     "day": "Tuesday",
-    "subject": "Environment: Issues and Challenges (EIC) C",
-    "courseCode": "AE009",
+    "subject": "Caste in Contemporary India",
+    "courseCode": "SC807",
     "time": "3.30-5.30",
-    "room": "SSR-3"
+    "room": "N-4"
   },
   {
     "day": "Tuesday",
-    "subject": "Environment: Issues and Challenges (EIC) D",
-    "courseCode": "AE009",
+    "subject": "Language Through Literature B",
+    "courseCode": "SE004",
     "time": "3.30-5.30",
-    "room": "N-4"
+    "room": "N-5"
+  },
+  {
+    "day": "Tuesday",
+    "subject": "Politics in India C",
+    "courseCode": "PO603",
+    "time": "3.30-5.30",
+    "room": "CR-11"
   },
   {
     "day": "Tuesday",
@@ -694,1409 +911,1395 @@
   },
   {
     "day": "Tuesday",
-    "subject": "Environment: Issues and Challenges (EIC) D",
-    "courseCode": "AE009",
-    "time": "3.30-5.30",
-    "room": "CR-11"
-  },
-  {
-    "day": "Tuesday",
-    "subject": "Introduction to C Language",
-    "courseCode": "SE011",
+    "subject": "Language Through Literature A",
+    "courseCode": "SE004",
     "time": "3.30-5.30",
     "room": "301"
   },
   {
     "day": "Wednesday",
-    "subject": "Introduction to Research Methods",
-    "courseCode": "EN216",
+    "subject": "Contemporary India, 1947-1992",
+    "courseCode": "HS412",
     "time": "9-11",
     "room": "305"
   },
   {
     "day": "Wednesday",
-    "subject": "Calculus",
-    "courseCode": "MA502",
+    "subject": "Linear Optimization and Application",
+    "courseCode": "MA511",
     "time": "9-11",
-    "room": "CR-1"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Numerical Analysis",
-    "courseCode": "MA504",
-    "time": "9-11",
-    "room": "WS-2B"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Introduction to Indian Art and Architecture",
-    "courseCode": "HS435",
-    "time": "9-11",
-    "room": "CR-3"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Conceptualising Rural and Urban Societies",
-    "courseCode": "SC804",
-    "time": "9-11",
-    "room": "CR-4"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Sociological Theory-I",
-    "courseCode": "SC810",
-    "time": "9-11",
-    "room": "CR-6"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Language, Learning, and the Learner",
-    "courseCode": "ENM001",
-    "time": "9-11",
-    "room": "N-4"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Psychology for India A",
-    "courseCode": "PS710",
-    "time": "9-11",
-    "room": "NL-2"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Psychology for India B",
-    "courseCode": "PS710",
-    "time": "9-11",
-    "room": "CR-11"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Modern India",
-    "courseCode": "HS410",
-    "time": "11-1",
-    "room": "305"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Statistical Methods for Economics A",
-    "courseCode": "EC104",
-    "time": "11-1",
-    "room": "CR-1"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "MA Research Methodology",
-    "courseCode": "MA Research Methodology",
-    "time": "11-1",
-    "room": "CR-3"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Psychosocial Perspectives in Education",
-    "courseCode": "PS734",
-    "time": "11-1",
-    "room": "CR-4"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Mathematics for Economics",
-    "courseCode": "EC101",
-    "time": "11-1",
-    "room": "CR-5"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "‘Methods and Techniques in Sociology’",
-    "courseCode": "SC815",
-    "time": "11-1",
-    "room": "CR-6"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Literatures of the Indian Subcontinent A",
-    "courseCode": "EN201",
-    "time": "11-1",
-    "room": "SSR-1"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Literatures of the Indian Subcontinent B",
-    "courseCode": "EN201",
-    "time": "11-1",
-    "room": "SSR-2"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Colonialism and Nationalism in India A",
-    "courseCode": "PO631",
-    "time": "11-1",
-    "room": "SSR-3"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Medieval World",
-    "courseCode": "HS405",
-    "time": "11-1",
-    "room": "N-4"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Development Economics",
-    "courseCode": "EC112",
-    "time": "11-1",
-    "room": "N-5"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Understanding Self and Personality B",
-    "courseCode": "PS701",
-    "time": "11-1",
-    "room": "NL-2"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Introduction to Sociological Concepts and Thinkers",
-    "courseCode": "SC819",
-    "time": "11-1",
-    "room": "CR-11"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Understanding Self and Personality A",
-    "courseCode": "PS701",
-    "time": "11-1",
-    "room": "301"
-  },
-  {
-    "day": "Friday",
-    "subject": "Numerical Analysis Lab",
-    "courseCode": "MA504",
-    "time": "11-12",
-    "room": "Lab-58"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Delhi in History",
-    "courseCode": "HS406",
-    "time": "1.30-3.30",
-    "room": "305"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Public Economics: Theory and Policy",
-    "courseCode": "EC111",
-    "time": "1.30-3.30",
-    "room": "CR-1"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Algebra II",
-    "courseCode": "MA506",
-    "time": "1.30-3.30",
-    "room": "WS-2B"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Macroeconomics-1 B",
-    "courseCode": "EC106",
-    "time": "1.30-3.30",
-    "room": "CR-3"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Ordinary Differential Equations",
-    "courseCode": "MA510",
-    "time": "1.30-3.30",
-    "room": "CR-4"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Statistics for Economics",
-    "courseCode": "EC102",
-    "time": "1.30-3.30",
-    "room": "CR-5"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "School, Schooling and Education",
-    "courseCode": "GE913",
-    "time": "1.30-3.30",
-    "room": "CR-6"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Bhartiya katha Sahitya evam anya Gadya Vidhayen (GE Hindi)",
-    "courseCode": "GE310",
-    "time": "1.30-3.30",
-    "room": "WS-1A"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Feminism: Theory and Practice A",
-    "courseCode": "GE001",
-    "time": "1.30-3.30",
-    "room": "N-4"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Feminism: Theory and Practice B",
-    "courseCode": "GE001",
-    "time": "1.30-3.30",
-    "room": "N-5"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Research Methods in Economics",
-    "courseCode": "EC121",
-    "time": "1.30-3.30",
-    "room": "NL-2"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Understanding the Past: Myths, Epics, Chronicles and Histories",
-    "courseCode": "HS401",
-    "time": "1.30-3.30",
-    "room": "CR-11"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Introduction to Cultural studies",
-    "courseCode": "EN238",
-    "time": "1.30-3.30",
-    "room": "301"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Cyber Security",
-    "courseCode": "MA561",
-    "time": "3.30-5.30",
-    "room": "CR-1"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "International trade",
-    "courseCode": "EC115",
-    "time": "3.30-5.30",
-    "room": "CR-3"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Gendered Lives in Performance",
-    "courseCode": "GE004",
-    "time": "3.30-5.30",
-    "room": "CR-4"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Issues of Gender in Indian Literary Texts",
-    "courseCode": "EN232",
-    "time": "3.30-5.30",
-    "room": "CR-5"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Economy and Society",
-    "courseCode": "SC835",
-    "time": "3.30-5.30",
-    "room": "CR-6"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Protests, Resistance and Movements in Colonial India",
-    "courseCode": "HS436",
-    "time": "3.30-5.30",
-    "room": "WS-1A"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Colonialism and Nationalism in India B",
-    "courseCode": "PO631",
-    "time": "3.30-5.30",
-    "room": "N-5"
-  },
-  {
-    "day": "Wednesday",
-    "subject": "Ancient Societies",
-    "courseCode": "HS402",
-    "time": "3.30-5.30",
-    "room": "CR-11"
-  },
-  {
-    "day": "Thursday",
-    "subject": "Western Political Thought A",
-    "courseCode": "PO604",
-    "time": "9-11",
-    "room": "305"
-  },
-  {
-    "day": "Thursday",
-    "subject": "Theories of Marginality",
-    "courseCode": "EN215",
-    "time": "9-11",
-    "room": "CR-1"
-  },
-  {
-    "day": "Thursday",
-    "subject": "English for Academic Purposes C",
-    "courseCode": "AE001",
-    "time": "9-11",
-    "room": "CR-3"
-  },
-  {
-    "day": "Thursday",
-    "subject": "Modernism",
-    "courseCode": "EN210",
-    "time": "9-11",
-    "room": "CR-4"
-  },
-  {
-    "day": "Thursday",
-    "subject": "English for Academic Purposes A",
-    "courseCode": "AE001",
-    "time": "9-11",
-    "room": "CR-5"
-  },
-  {
-    "day": "Thursday",
-    "subject": "English for Academic Purposes B",
-    "courseCode": "AE001",
-    "time": "9-11",
-    "room": "CR-6"
-  },
-  {
-    "day": "Thursday",
-    "subject": "English Proficiency Course",
-    "courseCode": "SE001",
-    "time": "9-11",
-    "room": "SSR-1"
-  },
-  {
-    "day": "Thursday",
-    "subject": "English for Academic Purposes D",
-    "courseCode": "AE001",
-    "time": "9-11",
-    "room": "N-4"
-  },
-  {
-    "day": "Thursday",
-    "subject": "Statistical Methods for Economics B",
-    "courseCode": "EC104",
-    "time": "9-11",
-    "room": "N-5"
-  },
-  {
-    "day": "Thursday",
-    "subject": "Western Political Thought B",
-    "courseCode": "PO604",
-    "time": "9-11",
-    "room": "NL-2"
-  },
-  {
-    "day": "Thursday",
-    "subject": "The Epic B",
-    "courseCode": "EN204",
-    "time": "9-11",
-    "room": "CR-11"
-  },
-  {
-    "day": "Thursday",
-    "subject": "The Epic A",
-    "courseCode": "EN204",
-    "time": "9-11",
-    "room": "301"
-  },
-  {
-    "day": "Thursday",
-    "subject": "Hindi (Vyaharik / Madhyamik) A",
-    "courseCode": "AE006",
-    "time": "11-1",
-    "room": "305"
-  },
-  {
-    "day": "Thursday",
-    "subject": "Advanced Analysis",
-    "courseCode": "MA540",
-    "time": "11-12",
     "room": "71B"
   },
   {
-    "day": "Thursday",
-    "subject": "Microeconomics-1 A",
-    "courseCode": "EC105",
+    "day": "Wednesday",
+    "subject": "PO637",
+    "courseCode": "PO637",
+    "time": "9-11",
+    "room": "71F"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "Introduction to Gender",
+    "courseCode": "AE041",
+    "time": "9-11",
+    "room": "CR-1"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "Introduction to the Social Sciences and Humanities",
+    "courseCode": "AE042",
+    "time": "9-11",
+    "room": "WS-2B"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "Quantative Methods",
+    "courseCode": "AE046",
+    "time": "9-11",
+    "room": "CR-3"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "MA550",
+    "courseCode": "MA550",
+    "time": "9-11",
+    "room": "CR-4"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "Algebra III Tutorial",
+    "courseCode": "MA509",
+    "time": "9-11",
+    "room": "CR-5"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "Sociological Theory II",
+    "courseCode": "SC812",
+    "time": "9-11",
+    "room": "CR-6"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "SC836",
+    "courseCode": "SC836",
+    "time": "9-11",
+    "room": "WS-1A"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "Environment: Issues and Challenges A",
+    "courseCode": "AE009",
+    "time": "9-11",
+    "room": "SSR-1"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "Environment: Issues and Challenges B",
+    "courseCode": "AE009",
+    "time": "9-11",
+    "room": "SSR-2"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "Environment: Issues and Challenges C",
+    "courseCode": "AE009",
+    "time": "9-11",
+    "room": "SSR-3"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "Written for Children and Young Adult",
+    "courseCode": "EN233",
+    "time": "9-11",
+    "room": "N-4"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "PS717",
+    "courseCode": "PS717",
+    "time": "9-11",
+    "room": "N-5"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "The Romantic Age",
+    "courseCode": "EN203",
+    "time": "9-11",
+    "room": "301"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "EN239",
+    "courseCode": "EN239",
+    "time": "11-1",
+    "room": "305"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "SC838",
+    "courseCode": "SC838",
+    "time": "11-1",
+    "room": "71B"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "HS441",
+    "courseCode": "HS441",
+    "time": "11-1",
+    "room": "71F"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "Folk, Oral, Indigenous, Popular Cultures",
+    "courseCode": "EN207",
     "time": "11-1",
     "room": "CR-1"
   },
   {
-    "day": "Thursday",
-    "subject": "Analysis II",
-    "courseCode": "MA505",
+    "day": "Wednesday",
+    "subject": "MA548",
+    "courseCode": "MA548",
     "time": "11-1",
     "room": "WS-2B"
   },
   {
-    "day": "Thursday",
-    "subject": "Marriage, Kinship and Family Forms",
-    "courseCode": "SC805",
+    "day": "Wednesday",
+    "subject": "Gender and Society",
+    "courseCode": "SC809",
     "time": "11-1",
     "room": "CR-3"
   },
   {
-    "day": "Thursday",
-    "subject": "Reading Crime Fiction",
-    "courseCode": "EN237",
+    "day": "Wednesday",
+    "subject": "Politics in India B",
+    "courseCode": "PO603",
     "time": "11-1",
     "room": "CR-4"
   },
   {
-    "day": "Thursday",
-    "subject": "India's Foreign Policy B",
-    "courseCode": "PO610",
+    "day": "Wednesday",
+    "subject": "Algebra I",
+    "courseCode": "MA503",
     "time": "11-1",
     "room": "CR-5"
   },
   {
-    "day": "Thursday",
-    "subject": "Reading and Academic Writing in Historical Study",
-    "courseCode": "HS414",
+    "day": "Wednesday",
+    "subject": "History of Psychology B",
+    "courseCode": "PS703",
+    "time": "11-1",
+    "room": "CR-10"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "EC123",
+    "courseCode": "EC123",
     "time": "11-1",
     "room": "CR-6"
   },
   {
-    "day": "Thursday",
-    "subject": "Modern and Post Modern World",
-    "courseCode": "HS411",
+    "day": "Wednesday",
+    "subject": "Counselling",
+    "courseCode": "PS713",
     "time": "11-1",
     "room": "WS-1A"
   },
   {
-    "day": "Thursday",
-    "subject": "Hindi (Vyaharik / Madhyamik) B",
-    "courseCode": "AE006",
+    "day": "Wednesday",
+    "subject": "Experiments in Psychology B",
+    "courseCode": "PS708",
     "time": "11-1",
     "room": "SSR-1"
   },
   {
-    "day": "Thursday",
-    "subject": "Hindi (Vyaharik / Madhyamik) C",
-    "courseCode": "AE006",
+    "day": "Wednesday",
+    "subject": "Econometrics-I",
+    "courseCode": "EC109",
     "time": "11-1",
     "room": "SSR-2"
   },
   {
-    "day": "Thursday",
-    "subject": "Hindi (Vyaharik / Madhyamik) D",
-    "courseCode": "AE006",
+    "day": "Wednesday",
+    "subject": "Number Theory and Cryptography",
+    "courseCode": "MA515",
     "time": "11-1",
     "room": "SSR-3"
   },
   {
-    "day": "Thursday",
-    "subject": "Money, Banking and Finance",
-    "courseCode": "EC131",
+    "day": "Wednesday",
+    "subject": "EC137",
+    "courseCode": "EC137",
     "time": "11-1",
     "room": "N-4"
   },
   {
-    "day": "Thursday",
-    "subject": "India's Foreign Policy A",
-    "courseCode": "PO610",
+    "day": "Wednesday",
+    "subject": "Experiments in Psychology A",
+    "courseCode": "PS708",
     "time": "11-1",
     "room": "N-5"
   },
   {
-    "day": "Thursday",
-    "subject": "Introduction to Drama A",
-    "courseCode": "EN206",
+    "day": "Wednesday",
+    "subject": "History of Psychology A",
+    "courseCode": "PS703",
     "time": "11-1",
     "room": "NL-2"
   },
   {
-    "day": "Thursday",
-    "subject": "Introduction to Drama B",
-    "courseCode": "EN206",
-    "time": "11-1",
-    "room": "CR-11"
-  },
-  {
-    "day": "Thursday",
-    "subject": "Hindi (Vyaharik / Madhyamik)",
-    "courseCode": "AE007",
+    "day": "Wednesday",
+    "subject": "Politics in India A",
+    "courseCode": "PO603",
     "time": "11-1",
     "room": "301"
   },
   {
-    "day": "Thursday",
-    "subject": "Comparative Government and Politics A",
-    "courseCode": "PO606",
+    "day": "Wednesday",
+    "subject": "Sahitya Ki Samajh",
+    "courseCode": "AE049",
     "time": "1.30-3.30",
     "room": "305"
   },
   {
-    "day": "Thursday",
-    "subject": "Introduction to Global International Relations: Non- Western Perspective",
-    "courseCode": "PO614",
+    "day": "Wednesday",
+    "subject": "EN242",
+    "courseCode": "EN242",
+    "time": "1.30-3.30",
+    "room": "71B"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "PS719",
+    "courseCode": "PS719",
     "time": "1.30-3.30",
     "room": "CR-1"
   },
   {
-    "day": "Thursday",
-    "subject": "Introduction to Mathematical Thinking",
-    "courseCode": "MA501",
+    "day": "Wednesday",
+    "subject": "GE305",
+    "courseCode": "GE305",
     "time": "1.30-3.30",
     "room": "WS-2B"
   },
   {
-    "day": "Thursday",
-    "subject": "MA English Structure and Practice",
-    "courseCode": "MA English Structure and Practice",
+    "day": "Wednesday",
+    "subject": "Bhartiya evam Vishwa Sahitya",
+    "courseCode": "GE303",
     "time": "1.30-3.30",
     "room": "CR-3"
   },
   {
-    "day": "Thursday",
-    "subject": "Comparative Government and Politics B",
-    "courseCode": "PO606",
+    "day": "Wednesday",
+    "subject": "Being a Girl: Representing Girlhoods, Issues of Culture, Conflict and Power",
+    "courseCode": "GE005",
     "time": "1.30-3.30",
     "room": "CR-4"
   },
   {
-    "day": "Thursday",
-    "subject": "Sociology of Work",
-    "courseCode": "SC831",
+    "day": "Wednesday",
+    "subject": "Basics of Performance Making",
+    "courseCode": "GE918",
     "time": "1.30-3.30",
     "room": "CR-5"
   },
   {
-    "day": "Thursday",
-    "subject": "Mathematical Modelling",
-    "courseCode": "MA541",
+    "day": "Wednesday",
+    "subject": "Wars and Revolutions in Twentieth Century",
+    "courseCode": "HS413",
+    "time": "1.30-3.30",
+    "room": "CR-10"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "Film, History, Society",
+    "courseCode": "GE912",
     "time": "1.30-3.30",
     "room": "CR-6"
   },
   {
-    "day": "Thursday",
-    "subject": "Literary Theory",
-    "courseCode": "EN211",
+    "day": "Wednesday",
+    "subject": "HS440",
+    "courseCode": "HS440",
     "time": "1.30-3.30",
     "room": "WS-1A"
   },
   {
-    "day": "Thursday",
-    "subject": "Theories and Methods in the Study of History",
-    "courseCode": "HS437",
+    "day": "Wednesday",
+    "subject": "SC837",
+    "courseCode": "SC837",
+    "time": "1.30-3.30",
+    "room": "SSR-1"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "MA561",
+    "courseCode": "MA561",
+    "time": "1.30-3.30",
+    "room": "SSR-2"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "Issues in Social Policy",
+    "courseCode": "EC135",
+    "time": "1.30-3.30",
+    "room": "SSR-3"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "Understanding Ambedkar B",
+    "courseCode": "GE008",
     "time": "1.30-3.30",
     "room": "N-4"
   },
   {
-    "day": "Thursday",
-    "subject": "Microeconomics-1 B",
-    "courseCode": "EC105",
-    "time": "1:30-3:30",
-    "room": "301/N-5"
-  },
-  {
-    "day": "Thursday",
-    "subject": "Community Mental Health",
-    "courseCode": "PS715",
+    "day": "Wednesday",
+    "subject": "EC116",
+    "courseCode": "EC116",
     "time": "1.30-3.30",
-    "room": "NL-2"
+    "room": "N-5"
   },
   {
-    "day": "Thursday",
-    "subject": "Sociology of India",
-    "courseCode": "SC803",
+    "day": "Wednesday",
+    "subject": "Principles of Macroeconomic B",
+    "courseCode": "EC102",
     "time": "1.30-3.30",
     "room": "CR-11"
   },
   {
-    "day": "Thursday",
-    "subject": "Bidhan MA Course",
-    "courseCode": "Bidhan MA Course",
+    "day": "Wednesday",
+    "subject": "PO618",
+    "courseCode": "PO618",
+    "time": "1.30-3.30",
+    "room": "NL-2"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "Understanding Ambedkar A",
+    "courseCode": "GE008",
     "time": "1.30-3.30",
     "room": "301"
   },
   {
-    "day": "Thursday",
-    "subject": "Understanding love from psychosocial perspectives",
-    "courseCode": "PS735",
-    "time": "3.30-5.30",
-    "room": "305"
-  },
-  {
-    "day": "Thursday",
-    "subject": "Party Politics in India",
-    "courseCode": "PO632",
-    "time": "3.30-5.30",
-    "room": "CR-1"
-  },
-  {
-    "day": "Thursday",
-    "subject": "Indian and World Literatures",
-    "courseCode": "EN231",
-    "time": "3.30-5.30",
-    "room": "WS-2B"
-  },
-  {
-    "day": "Thursday",
-    "subject": "Research Methods for Political Science",
-    "courseCode": "PO615",
-    "time": "3.30-5.30",
-    "room": "CR-3"
-  },
-  {
-    "day": "Thursday",
-    "subject": "Social Movements",
-    "courseCode": "SC811",
-    "time": "3.30-5.30",
-    "room": "CR-5"
-  },
-  {
-    "day": "Thursday",
-    "subject": "Economics of Regulation",
-    "courseCode": "EC138",
-    "time": "3.30-5.30",
-    "room": "CR-6"
-  },
-  {
-    "day": "Thursday",
-    "subject": "Histories of Caste: Hierarchy, Identity and Resistance in South Asia",
-    "courseCode": "HS433",
-    "time": "3.30-5.30",
-    "room": "WS-1A"
-  },
-  {
-    "day": "Thursday",
-    "subject": "Environment: Issues and Challenges (EIC) A",
-    "courseCode": "AE009",
-    "time": "3.30-5.30",
-    "room": "SSR-1"
-  },
-  {
-    "day": "Thursday",
-    "subject": "Environment: Issues and Challenges (EIC) B",
-    "courseCode": "AE009",
+    "day": "Wednesday",
+    "subject": "PO638",
+    "courseCode": "PO638",
     "time": "3.30-5.30",
     "room": "SSR-2"
   },
   {
-    "day": "Thursday",
-    "subject": "Environment: Issues and Challenges (EIC) C",
-    "courseCode": "AE009",
-    "time": "3.30-5.30",
-    "room": "SSR-3"
-  },
-  {
-    "day": "Thursday",
-    "subject": "Environment: Issues and Challenges (EIC) D",
-    "courseCode": "AE009",
-    "time": "3.30-5.30",
-    "room": "N-4"
-  },
-  {
-    "day": "Thursday",
-    "subject": "IASTN",
-    "courseCode": "SE008",
+    "day": "Wednesday",
+    "subject": "Language Through Literature B",
+    "courseCode": "SE004",
     "time": "3.30-5.30",
     "room": "N-5"
   },
   {
-    "day": "Thursday",
+    "day": "Wednesday",
+    "subject": "Politics in India C",
+    "courseCode": "PO603",
+    "time": "3.30-5.30",
+    "room": "CR-11"
+  },
+  {
+    "day": "Wednesday",
     "subject": "IT Networking Fundamentals",
     "courseCode": "SE002",
     "time": "3.30-5.30",
     "room": "NL-2"
   },
   {
+    "day": "Wednesday",
+    "subject": "Language Through Literature A",
+    "courseCode": "SE004",
+    "time": "3.30-5.30",
+    "room": "301"
+  },
+  {
+    "day": "Wednesday",
+    "subject": "MA549 Lab/Tutorial",
+    "courseCode": "MA549",
+    "time": "3.30-5.30",
+    "room": "Lab-58"
+  },
+  {
     "day": "Thursday",
-    "subject": "Environment: Issues and Challenges (EIC) D",
-    "courseCode": "AE009",
+    "subject": "Logic and Reasoning",
+    "courseCode": "AE044",
+    "time": "9-11",
+    "room": "305"
+  },
+  {
+    "day": "Thursday",
+    "subject": "MA561",
+    "courseCode": "MA561",
+    "time": "9-11",
+    "room": "71B"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Public Administration",
+    "courseCode": "PO609",
+    "time": "9-11",
+    "room": "71F"
+  },
+  {
+    "day": "Thursday",
+    "subject": "EN217",
+    "courseCode": "EN217",
+    "time": "9-11",
+    "room": "CR-1"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Vyavaharik Hindi Bhasha B",
+    "courseCode": "AE006",
+    "time": "9-11",
+    "room": "WS-2B"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Engendering Peace and Justice Studies in South Asia",
+    "courseCode": "SC833",
+    "time": "9-11",
+    "room": "CR-3"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Organizational Behaviour",
+    "courseCode": "PS714",
+    "time": "9-11",
+    "room": "CR-4"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Vyavaharik Hindi Bhasha C",
+    "courseCode": "AE006",
+    "time": "9-11",
+    "room": "CR-5"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Vyavaharik Hindi Bhasha D",
+    "courseCode": "AE006",
+    "time": "9-11",
+    "room": "CR-10"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Vyavaharik Hindi Bhasha A",
+    "courseCode": "AE006",
+    "time": "9-11",
+    "room": "CR-6"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Partial Differetial Equations",
+    "courseCode": "MA542",
+    "time": "9-11",
+    "room": "WS-1A"
+  },
+  {
+    "day": "Thursday",
+    "subject": "GE904",
+    "courseCode": "GE904",
+    "time": "9-11",
+    "room": "SSR-1"
+  },
+  {
+    "day": "Thursday",
+    "subject": "EC141",
+    "courseCode": "EC141",
+    "time": "9-11",
+    "room": "SSR-3"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Early Modern World",
+    "courseCode": "HS408",
+    "time": "9-11",
+    "room": "CR-11"
+  },
+  {
+    "day": "Thursday",
+    "subject": "MA549",
+    "courseCode": "MA549",
+    "time": "11-1",
+    "room": "305"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Sahitya Aur Cinema",
+    "courseCode": "AE048",
+    "time": "11-1",
+    "room": "71B"
+  },
+  {
+    "day": "Thursday",
+    "subject": "HS438",
+    "courseCode": "HS438",
+    "time": "11-1",
+    "room": "71F"
+  },
+  {
+    "day": "Thursday",
+    "subject": "The Romantic Age B",
+    "courseCode": "EN203",
+    "time": "11-1",
+    "room": "CR-1"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Analysis I",
+    "courseCode": "MA502",
+    "time": "11-1",
+    "room": "WS-2B"
+  },
+  {
+    "day": "Thursday",
+    "subject": "The Romantic Age A",
+    "courseCode": "EN203",
+    "time": "11-1",
+    "room": "CR-3"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Critical Developmental Psychology",
+    "courseCode": "PS733",
+    "time": "11-1",
+    "room": "CR-4"
+  },
+  {
+    "day": "Thursday",
+    "subject": "International Governance and Institutions A",
+    "courseCode": "PO612",
+    "time": "11-1",
+    "room": "CR-10"
+  },
+  {
+    "day": "Thursday",
+    "subject": "EN240",
+    "courseCode": "EN240",
+    "time": "11-1",
+    "room": "CR-6"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Understanding Poetry",
+    "courseCode": "EN209",
+    "time": "11-1",
+    "room": "SSR-1"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Literary Translation in India: Process, Poetics and Politics",
+    "courseCode": "EN235",
+    "time": "11-1",
+    "room": "SSR-2"
+  },
+  {
+    "day": "Thursday",
+    "subject": "International Governance and Institutions B",
+    "courseCode": "PO612",
+    "time": "11-1",
+    "room": "SSR-3"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Caste in Contemporary India",
+    "courseCode": "SC807",
+    "time": "11-1",
+    "room": "N-4"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Econometrics-2",
+    "courseCode": "EC113",
+    "time": "11-1",
+    "room": "N-5"
+  },
+  {
+    "day": "Thursday",
+    "subject": "International Relations A",
+    "courseCode": "PO608",
+    "time": "11-1",
+    "room": "CR-11"
+  },
+  {
+    "day": "Thursday",
+    "subject": "International Relations B",
+    "courseCode": "PO608",
+    "time": "11-1",
+    "room": "NL-2"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Human Cognition A",
+    "courseCode": "PS702",
+    "time": "11-1",
+    "room": "301"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Partial Differetial Equations Lab/Tutorial",
+    "courseCode": "MA542",
+    "time": "11-1",
+    "room": "Lab-58"
+  },
+  {
+    "day": "Thursday",
+    "subject": "SC816",
+    "courseCode": "SC816",
+    "time": "1.30-3.30",
+    "room": "305"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Community Engagement Services A",
+    "courseCode": "CES",
+    "time": "1.30-3.30",
+    "room": "CR-1"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Community Engagement Services C",
+    "courseCode": "CES",
+    "time": "1.30-3.30",
+    "room": "CR-3"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Introduction Dance movement analysis",
+    "courseCode": "GE919",
+    "time": "1.30-3.30",
+    "room": "CR-4"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Sampadan Prakriya aur Saaj -Sajja",
+    "courseCode": "GE308",
+    "time": "1.30-3.30",
+    "room": "CR-5"
+  },
+  {
+    "day": "Thursday",
+    "subject": "India 1700-1857",
+    "courseCode": "HS409",
+    "time": "1.30-3.30",
+    "room": "CR-10"
+  },
+  {
+    "day": "Thursday",
+    "subject": "EC142",
+    "courseCode": "EC142",
+    "time": "1.30-3.30",
+    "room": "CR-6"
+  },
+  {
+    "day": "Thursday",
+    "subject": "MA562",
+    "courseCode": "MA562",
+    "time": "1.30-3.30",
+    "room": "WS-1A"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Macroeconomics-II",
+    "courseCode": "EC108",
+    "time": "1.30-3.30",
+    "room": "SSR-1"
+  },
+  {
+    "day": "Thursday",
+    "subject": "HS442",
+    "courseCode": "HS442",
+    "time": "1.30-3.30",
+    "room": "SSR-2"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Community Engagement Services D",
+    "courseCode": "CES",
+    "time": "1.30-3.30",
+    "room": "N-4"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Academic Reading and Writing for Sociology",
+    "courseCode": "SC813",
+    "time": "1.30-3.30",
+    "room": "CR-11"
+  },
+  {
+    "day": "Thursday",
+    "subject": "PO618",
+    "courseCode": "PO618",
+    "time": "1.30-3.30",
+    "room": "NL-2"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Community Engagement Services B",
+    "courseCode": "CES",
+    "time": "1.30-3.30",
+    "room": "301"
+  },
+  {
+    "day": "Thursday",
+    "subject": "Probabilty and Statistics Lab",
+    "courseCode": "MA507",
+    "time": "1.30-3.30",
+    "room": "Lab-58"
+  },
+  {
+    "day": "Thursday",
+    "subject": "EC145",
+    "courseCode": "EC145",
+    "time": "3.30-5.30",
+    "room": "WS-2B"
+  },
+  {
+    "day": "Thursday",
+    "subject": "HS440",
+    "courseCode": "HS440",
+    "time": "3.30-5.30",
+    "room": "CR-3"
+  },
+  {
+    "day": "Thursday",
+    "subject": "SC836",
+    "courseCode": "SC836",
+    "time": "3.30-5.30",
+    "room": "WS-1A"
+  },
+  {
+    "day": "Thursday",
+    "subject": "English for Academic Purposes C",
+    "courseCode": "AE001",
+    "time": "3.30-5.30",
+    "room": "N-5"
+  },
+  {
+    "day": "Thursday",
+    "subject": "English for Academic Purposes B",
+    "courseCode": "AE001",
     "time": "3.30-5.30",
     "room": "CR-11"
   },
   {
     "day": "Thursday",
-    "subject": "Introduction to C Language",
-    "courseCode": "SE011",
+    "subject": "English for Academic Purposes A",
+    "courseCode": "AE001",
+    "time": "3.30-5.30",
+    "room": "NL-2"
+  },
+  {
+    "day": "Thursday",
+    "subject": "English for Academic Purposes D",
+    "courseCode": "AE001",
     "time": "3.30-5.30",
     "room": "301"
   },
   {
+    "day": "Thursday",
+    "subject": "Linear Optimization and Application Lab/Tutorial",
+    "courseCode": "MA511",
+    "time": "3.30-5.30",
+    "room": "Lab-58"
+  },
+  {
     "day": "Friday",
-    "subject": "Medieval India 1",
-    "courseCode": "HS404",
+    "subject": "Indian Constitution A",
+    "courseCode": "PO602",
     "time": "9-11",
     "room": "305"
   },
   {
     "day": "Friday",
-    "subject": "Public Policy",
-    "courseCode": "PO611",
+    "subject": "Mathematical Methods of Economics - 1 B",
+    "courseCode": "EC103",
     "time": "9-11",
     "room": "CR-1"
   },
   {
     "day": "Friday",
-    "subject": "Democracy, Governance and Development: The Indian Experience",
-    "courseCode": "PO635",
+    "subject": "PO639",
+    "courseCode": "PO639",
+    "time": "9-11",
+    "room": "WS-2B"
+  },
+  {
+    "day": "Friday",
+    "subject": "Indian Constitution B",
+    "courseCode": "PO602",
     "time": "9-11",
     "room": "CR-3"
   },
   {
     "day": "Friday",
-    "subject": "Psychology in Action A",
-    "courseCode": "PS731",
+    "subject": "Social and Political Movements in Contemporary India A",
+    "courseCode": "PO633",
     "time": "9-11",
     "room": "CR-4"
   },
   {
     "day": "Friday",
-    "subject": "Psychology in Action B",
-    "courseCode": "PS731",
+    "subject": "Sociology of Disaster and Risk Mitigation",
+    "courseCode": "SC834",
     "time": "9-11",
     "room": "CR-5"
   },
   {
     "day": "Friday",
-    "subject": "Culture, Identity and Society",
-    "courseCode": "SC814",
+    "subject": "Approaches and Theories of Language Learning",
+    "courseCode": "SE006",
+    "time": "9-11",
+    "room": "CR-10"
+  },
+  {
+    "day": "Friday",
+    "subject": "Postcolonial Literatures",
+    "courseCode": "EN213",
     "time": "9-11",
     "room": "CR-6"
   },
   {
     "day": "Friday",
-    "subject": "VAC1",
-    "courseCode": "VAC1",
+    "subject": "Social and Political Movements in Contemporary India B",
+    "courseCode": "PO633",
     "time": "9-11",
     "room": "WS-1A"
   },
   {
     "day": "Friday",
-    "subject": "VAC2",
-    "courseCode": "VAC2",
+    "subject": "Monetary Economics",
+    "courseCode": "EC136",
     "time": "9-11",
     "room": "SSR-1"
   },
   {
     "day": "Friday",
-    "subject": "VAC3",
-    "courseCode": "VAC3",
+    "subject": "Indian Constitution C",
+    "courseCode": "PO602",
     "time": "9-11",
     "room": "SSR-2"
   },
   {
     "day": "Friday",
-    "subject": "VAC4",
-    "courseCode": "VAC4",
+    "subject": "Mathematical Methods of Economics - 1 A",
+    "courseCode": "EC103",
     "time": "9-11",
     "room": "SSR-3"
   },
   {
     "day": "Friday",
-    "subject": "Globalization and Politics",
-    "courseCode": "GEPO1",
+    "subject": "Indian Constitution A",
+    "courseCode": "PO602",
     "time": "9-11",
     "room": "N-4"
   },
   {
     "day": "Friday",
-    "subject": "Financial Economics",
-    "courseCode": "EC140",
+    "subject": "Contemporary India, 1947-1992",
+    "courseCode": "HS412",
     "time": "9-11",
     "room": "N-5"
   },
   {
     "day": "Friday",
-    "subject": "Social Psychology A",
-    "courseCode": "PS704",
+    "subject": "Indian Constitution B",
+    "courseCode": "PO602",
+    "time": "9-11",
+    "room": "CR-11"
+  },
+  {
+    "day": "Friday",
+    "subject": "Understanding Childhood A",
+    "courseCode": "PS707",
+    "time": "9-11",
+    "room": "NL-2"
+  },
+  {
+    "day": "Friday",
+    "subject": "Understanding Childhood B",
+    "courseCode": "PS707",
     "time": "9-11",
     "room": "301"
   },
   {
     "day": "Friday",
-    "subject": "Social Psychology B",
-    "courseCode": "PS704",
-    "time": "9-11",
-    "room": "308"
-  },
-  {
-    "day": "Friday",
-    "subject": "State Politics in India A",
-    "courseCode": "PO605",
+    "subject": "EN219",
+    "courseCode": "EN219",
     "time": "11-1",
     "room": "305"
   },
   {
     "day": "Friday",
-    "subject": "Politics, Law and Society",
-    "courseCode": "SC806",
+    "subject": "SC818",
+    "courseCode": "SC818",
     "time": "11-1",
     "room": "CR-1"
   },
   {
     "day": "Friday",
-    "subject": "Understanding Cinema",
-    "courseCode": "EN236",
+    "subject": "Reading and Writing Sociology",
+    "courseCode": "SC802",
     "time": "11-1",
     "room": "WS-2B"
   },
   {
     "day": "Friday",
-    "subject": "Citizenship in the Contemporary World",
-    "courseCode": "PO634",
+    "subject": "Principles of Macroeconomic A",
+    "courseCode": "EC102",
     "time": "11-1",
     "room": "CR-3"
   },
   {
     "day": "Friday",
-    "subject": "MA English",
-    "courseCode": "MA English",
+    "subject": "Medieval India 2",
+    "courseCode": "HS407",
     "time": "11-1",
     "room": "CR-4"
   },
   {
     "day": "Friday",
-    "subject": "Food and Society",
-    "courseCode": "SC832",
+    "subject": "HS441",
+    "courseCode": "HS441",
     "time": "11-1",
     "room": "CR-5"
   },
   {
     "day": "Friday",
-    "subject": "Neuropsychology Through Clinical Cases A",
-    "courseCode": "PS732",
+    "subject": "Literatures of the Renaissance A",
+    "courseCode": "EN202",
+    "time": "11-1",
+    "room": "CR-10"
+  },
+  {
+    "day": "Friday",
+    "subject": "Algebra III",
+    "courseCode": "MA509",
     "time": "11-1",
     "room": "CR-6"
   },
   {
     "day": "Friday",
-    "subject": "Logic & Reasoning",
-    "courseCode": "AE044",
+    "subject": "Decolonisation in History",
+    "courseCode": "HS434",
     "time": "11-1",
     "room": "WS-1A"
   },
   {
     "day": "Friday",
-    "subject": "State Politics in India B",
-    "courseCode": "PO605",
+    "subject": "HS442",
+    "courseCode": "HS442",
     "time": "11-1",
     "room": "SSR-1"
   },
   {
     "day": "Friday",
-    "subject": "Understanding Poetry A",
-    "courseCode": "EN202",
+    "subject": "PO638",
+    "courseCode": "PO638",
     "time": "11-1",
     "room": "SSR-2"
   },
   {
     "day": "Friday",
-    "subject": "Understanding Poetry B",
-    "courseCode": "EN202",
+    "subject": "Research Methods B",
+    "courseCode": "PO613",
     "time": "11-1",
     "room": "SSR-3"
   },
   {
     "day": "Friday",
-    "subject": "Statistics A",
-    "courseCode": "PS705",
+    "subject": "Masculinities: Some critical sites",
+    "courseCode": "GE006",
     "time": "11-1",
     "room": "N-4"
   },
   {
     "day": "Friday",
-    "subject": "Statistics B",
-    "courseCode": "PS705",
+    "subject": "Research Methods A",
+    "courseCode": "PO613",
     "time": "11-1",
     "room": "N-5"
   },
   {
     "day": "Friday",
-    "subject": "Understanding Political Theory B",
-    "courseCode": "PO601",
-    "time": "11-1",
-    "room": "NL-2"
-  },
-  {
-    "day": "Friday",
-    "subject": "Understanding Political Theory A",
-    "courseCode": "PO601",
+    "subject": "Understanding Abnormality A",
+    "courseCode": "PS709",
     "time": "11-1",
     "room": "CR-11"
   },
   {
     "day": "Friday",
-    "subject": "Society and Economy of Medieval India",
-    "courseCode": "HS432",
+    "subject": "Early India",
+    "courseCode": "HS403",
+    "time": "11-1",
+    "room": "NL-2"
+  },
+  {
+    "day": "Friday",
+    "subject": "Understanding Abnormality B",
+    "courseCode": "PS709",
     "time": "11-1",
     "room": "301"
   },
   {
     "day": "Friday",
-    "subject": "Neuropsychology Through Clinical Cases B",
-    "courseCode": "PS732",
-    "time": "11-1",
-    "room": "308"
-  },
-  {
-    "day": "Friday",
-    "subject": "American Literature A",
-    "courseCode": "EN205",
+    "subject": "GE015",
+    "courseCode": "GE015",
     "time": "1.30-3.30",
     "room": "305"
   },
   {
     "day": "Friday",
-    "subject": "American Literature B",
-    "courseCode": "EN205",
+    "subject": "Advanced Algebra",
+    "courseCode": "MA539",
+    "time": "1.30-3.30",
+    "room": "71F"
+  },
+  {
+    "day": "Friday",
+    "subject": "Econometrics-2",
+    "courseCode": "EC113",
     "time": "1.30-3.30",
     "room": "CR-1"
   },
   {
     "day": "Friday",
-    "subject": "Peace and Conflict Studies",
-    "courseCode": "PO636",
+    "subject": "Analysis III",
+    "courseCode": "MA508",
+    "time": "1.30-3.30",
+    "room": "WS-2B"
+  },
+  {
+    "day": "Friday",
+    "subject": "Religion and Society",
+    "courseCode": "SC808",
     "time": "1.30-3.30",
     "room": "CR-3"
   },
   {
     "day": "Friday",
-    "subject": "Advanced Research Methods in Psychology",
-    "courseCode": "PS716",
+    "subject": "Sociology of India",
+    "courseCode": "SC803",
     "time": "1.30-3.30",
     "room": "CR-4"
   },
   {
     "day": "Friday",
-    "subject": "EC135",
-    "courseCode": "EC135",
+    "subject": "Microeconomics-II",
+    "courseCode": "EC107",
+    "time": "1.30-3.30",
+    "room": "CR-5"
+  },
+  {
+    "day": "Friday",
+    "subject": "HS415",
+    "courseCode": "HS415",
+    "time": "1.30-3.30",
+    "room": "CR-10"
+  },
+  {
+    "day": "Friday",
+    "subject": "Genres of Fiction",
+    "courseCode": "EN208",
     "time": "1.30-3.30",
     "room": "CR-6"
   },
   {
     "day": "Friday",
-    "subject": "Reading Gendered Power in Dystopia",
-    "courseCode": "GE003",
+    "subject": "Psychological Testing",
+    "courseCode": "PS712",
     "time": "1.30-3.30",
     "room": "WS-1A"
   },
   {
     "day": "Friday",
-    "subject": "Indian History through Literature",
-    "courseCode": "GE908",
-    "time": "1.30-3.30",
-    "room": "SSR-1"
-  },
-  {
-    "day": "Friday",
-    "subject": "Basics of Performance Making",
-    "courseCode": "GE918",
-    "time": "1.30-3.30",
-    "room": "SSR-2"
-  },
-  {
-    "day": "Friday",
-    "subject": "Sanjhi Sanskriti aur Hindustani Kavita",
-    "courseCode": "GE304",
-    "time": "1.30-3.30",
-    "room": "SSR-3"
-  },
-  {
-    "day": "Friday",
-    "subject": "Macroeconomics-1 A",
-    "courseCode": "EC106",
+    "subject": "Literature and Cinema",
+    "courseCode": "EN212",
     "time": "1.30-3.30",
     "room": "N-4"
   },
   {
     "day": "Friday",
-    "subject": "Human Cognition A",
-    "courseCode": "PS702",
+    "subject": "PO616",
+    "courseCode": "PO616",
+    "time": "1.30-3.30",
+    "room": "N-5"
+  },
+  {
+    "day": "Friday",
+    "subject": "Ancient Societies",
+    "courseCode": "HS402",
+    "time": "1.30-3.30",
+    "room": "CR-11"
+  },
+  {
+    "day": "Friday",
+    "subject": "GE009 A",
+    "courseCode": "GE009",
     "time": "1.30-3.30",
     "room": "NL-2"
+  },
+  {
+    "day": "Friday",
+    "subject": "GE009 B",
+    "courseCode": "GE009",
+    "time": "1.30-3.30",
+    "room": "301"
+  },
+  {
+    "day": "Friday",
+    "subject": "PS738",
+    "courseCode": "PS738",
+    "time": "1.30-3.30",
+    "room": "308"
+  },
+  {
+    "day": "Friday",
+    "subject": "Modern Movements in Arts",
+    "courseCode": "EN234",
+    "time": "3.30-5.30",
+    "room": "CR-1"
+  },
+  {
+    "day": "Friday",
+    "subject": "PS737",
+    "courseCode": "PS737",
+    "time": "3.30-5.30",
+    "room": "CR-3"
+  },
+  {
+    "day": "Friday",
+    "subject": "Macroeconomics-II",
+    "courseCode": "EC108",
+    "time": "3.30-5.30",
+    "room": "CR-4"
+  },
+  {
+    "day": "Friday",
+    "subject": "Early Modern World",
+    "courseCode": "HS408",
+    "time": "3.30-5.30",
+    "room": "N-4"
+  },
+  {
+    "day": "Friday",
+    "subject": "Principles of Macroeconomic B",
+    "courseCode": "EC102",
+    "time": "3.30-5.30",
+    "room": "CR-11"
   },
   {
     "day": "Friday",
     "subject": "Human Cognition B",
     "courseCode": "PS702",
-    "time": "1.30-3.30",
-    "room": "CR-11"
-  },
-  {
-    "day": "Friday",
-    "subject": "Methods in Psychology A",
-    "courseCode": "PS706",
-    "time": "1.30-3.30",
-    "room": "301"
-  },
-  {
-    "day": "Friday",
-    "subject": "Methods in Psychology B",
-    "courseCode": "PS706",
-    "time": "1.30-3.30",
-    "room": "308"
-  },
-  {
-    "day": "Friday",
-    "subject": "Hindi Sahitya Itihas ki rooprekha",
-    "courseCode": "AE047",
-    "time": "3.30-5.30",
-    "room": "CR-4"
-  },
-  {
-    "day": "Friday",
-    "subject": "Business Communication I",
-    "courseCode": "SE005",
-    "time": "3.30-5.30",
-    "room": "CR-5"
-  },
-  {
-    "day": "Friday",
-    "subject": "Clinical Case Study Method A",
-    "courseCode": "PS711",
-    "time": "3.30-5.30",
-    "room": "301"
-  },
-  {
-    "day": "Friday",
-    "subject": "Clinical Case Study Method B",
-    "courseCode": "PS711",
     "time": "3.30-5.30",
     "room": "308"
   },
   {
     "day": "Saturday",
-    "subject": "Medieval India 1",
-    "courseCode": "HS404",
-    "time": "9-11",
-    "room": "305"
-  },
-  {
-    "day": "Saturday",
-    "subject": "Public Policy",
-    "courseCode": "PO611",
-    "time": "9-11",
-    "room": "CR-1"
-  },
-  {
-    "day": "Saturday",
-    "subject": "Democracy, Governance and Development: The Indian Experience",
-    "courseCode": "PO635",
+    "subject": "Bhartiya evam Vishwa Sahitya",
+    "courseCode": "GE303",
     "time": "9-11",
     "room": "CR-3"
   },
   {
     "day": "Saturday",
-    "subject": "Psychology in Action A",
-    "courseCode": "PS731",
+    "subject": "Being a Girl: Representing Girlhoods, Issues of Culture, Conflict and Power",
+    "courseCode": "GE005",
     "time": "9-11",
     "room": "CR-4"
   },
   {
     "day": "Saturday",
-    "subject": "Psychology in Action B",
-    "courseCode": "PS731",
+    "subject": "Basics of Performance Making",
+    "courseCode": "GE918",
     "time": "9-11",
     "room": "CR-5"
   },
   {
     "day": "Saturday",
-    "subject": "Culture, Identity and Society",
-    "courseCode": "SC814",
+    "subject": "Film, History, Society",
+    "courseCode": "GE912",
+    "time": "9-11",
+    "room": "CR-10"
+  },
+  {
+    "day": "Saturday",
+    "subject": "EC145",
+    "courseCode": "EC145",
     "time": "9-11",
     "room": "CR-6"
   },
   {
     "day": "Saturday",
-    "subject": "VAC1",
-    "courseCode": "VAC1",
-    "time": "9-11",
-    "room": "WS-1A"
-  },
-  {
-    "day": "Saturday",
-    "subject": "VAC2",
-    "courseCode": "VAC2",
-    "time": "9-11",
-    "room": "SSR-1"
-  },
-  {
-    "day": "Saturday",
-    "subject": "VAC3",
-    "courseCode": "VAC3",
+    "subject": "Aarambhik Hindi Bhasha",
+    "courseCode": "AE008",
     "time": "9-11",
     "room": "SSR-2"
   },
   {
     "day": "Saturday",
-    "subject": "VAC4",
-    "courseCode": "VAC4",
+    "subject": "Medieval India 2",
+    "courseCode": "HS407",
     "time": "9-11",
     "room": "SSR-3"
   },
   {
     "day": "Saturday",
-    "subject": "Globalization and Politics",
-    "courseCode": "GEPO1",
+    "subject": "Understanding Ambedkar A",
+    "courseCode": "GE008",
     "time": "9-11",
-    "room": "N-4"
+    "room": "CR-11"
   },
   {
     "day": "Saturday",
-    "subject": "Financial Economics",
-    "courseCode": "EC140",
+    "subject": "Understanding Ambedkar B",
+    "courseCode": "GE008",
     "time": "9-11",
-    "room": "N-5"
+    "room": "NL-2"
   },
   {
     "day": "Saturday",
-    "subject": "Social Psychology A",
-    "courseCode": "PS704",
-    "time": "9-11",
-    "room": "301"
-  },
-  {
-    "day": "Saturday",
-    "subject": "Social Psychology B",
-    "courseCode": "PS704",
+    "subject": "History of Psychology B",
+    "courseCode": "PS703",
     "time": "9-11",
     "room": "308"
   },
   {
     "day": "Saturday",
-    "subject": "State Politics in India A",
-    "courseCode": "PO605",
+    "subject": "Logic and Reasoning",
+    "courseCode": "AE044",
     "time": "11-1",
     "room": "305"
   },
   {
     "day": "Saturday",
-    "subject": "Politics, Law and Society",
-    "courseCode": "SC806",
+    "subject": "Vyavaharik Hindi Bhasha A",
+    "courseCode": "AE006",
     "time": "11-1",
     "room": "CR-1"
   },
   {
     "day": "Saturday",
-    "subject": "Understanding Cinema",
-    "courseCode": "EN236",
+    "subject": "Vyavaharik Hindi Bhasha B",
+    "courseCode": "AE006",
     "time": "11-1",
     "room": "WS-2B"
   },
   {
     "day": "Saturday",
-    "subject": "Citizenship in the Contemporary World",
-    "courseCode": "PO634",
+    "subject": "Vyavaharik Hindi Bhasha D",
+    "courseCode": "AE006",
     "time": "11-1",
     "room": "CR-3"
   },
   {
     "day": "Saturday",
-    "subject": "Food and Society",
-    "courseCode": "SC832",
+    "subject": "Organizational Behaviour",
+    "courseCode": "PS714",
+    "time": "11-1",
+    "room": "CR-4"
+  },
+  {
+    "day": "Saturday",
+    "subject": "Indian Political Thought",
+    "courseCode": "PO607",
     "time": "11-1",
     "room": "CR-5"
   },
   {
     "day": "Saturday",
-    "subject": "Neuropsychology Through Clinical Cases A",
-    "courseCode": "PS732",
+    "subject": "Vyavaharik Hindi Bhasha C",
+    "courseCode": "AE006",
+    "time": "11-1",
+    "room": "CR-10"
+  },
+  {
+    "day": "Saturday",
+    "subject": "EC141",
+    "courseCode": "EC141",
     "time": "11-1",
     "room": "CR-6"
   },
   {
     "day": "Saturday",
-    "subject": "Logic & Reasoning",
-    "courseCode": "AE044",
+    "subject": "Engendering Peace and Justice Studies in South Asia",
+    "courseCode": "SC833",
     "time": "11-1",
     "room": "WS-1A"
   },
   {
     "day": "Saturday",
-    "subject": "State Politics in India B",
-    "courseCode": "PO605",
+    "subject": "GE904",
+    "courseCode": "GE904",
     "time": "11-1",
     "room": "SSR-1"
   },
   {
     "day": "Saturday",
-    "subject": "Understanding Poetry A",
-    "courseCode": "EN202",
-    "time": "11-1",
-    "room": "SSR-2"
-  },
-  {
-    "day": "Saturday",
-    "subject": "Understanding Poetry B",
-    "courseCode": "EN202",
-    "time": "11-1",
-    "room": "SSR-3"
-  },
-  {
-    "day": "Saturday",
-    "subject": "Statistics A",
-    "courseCode": "PS705",
+    "subject": "Medieval India 2",
+    "courseCode": "HS407",
     "time": "11-1",
     "room": "N-4"
   },
   {
     "day": "Saturday",
-    "subject": "Statistics B",
-    "courseCode": "PS705",
-    "time": "11-1",
-    "room": "N-5"
-  },
-  {
-    "day": "Saturday",
-    "subject": "Understanding Political Theory B",
-    "courseCode": "PO601",
-    "time": "11-1",
-    "room": "NL-2"
-  },
-  {
-    "day": "Saturday",
-    "subject": "Understanding Political Theory A",
-    "courseCode": "PO601",
-    "time": "11-1",
-    "room": "CR-11"
-  },
-  {
-    "day": "Saturday",
-    "subject": "Society and Economy of Medieval India",
-    "courseCode": "HS432",
-    "time": "11-1",
-    "room": "301"
-  },
-  {
-    "day": "Saturday",
-    "subject": "Neuropsychology Through Clinical Cases B",
-    "courseCode": "PS732",
-    "time": "11-1",
-    "room": "308"
-  },
-  {
-    "day": "Saturday",
-    "subject": "American Literature A",
-    "courseCode": "EN205",
-    "time": "1.30-3.30",
-    "room": "305"
-  },
-  {
-    "day": "Saturday",
-    "subject": "American Literature B",
-    "courseCode": "EN205",
+    "subject": "Community Engagement Services A",
+    "courseCode": "CES",
     "time": "1.30-3.30",
     "room": "CR-1"
   },
   {
     "day": "Saturday",
-    "subject": "Peace and Conflict Studies",
-    "courseCode": "PO636",
-    "time": "1.30-3.30",
-    "room": "CR-3"
-  },
-  {
-    "day": "Saturday",
-    "subject": "Advanced Research Methods in Psychology",
-    "courseCode": "PS716",
+    "subject": "Introduction Dance movement analysis",
+    "courseCode": "GE919",
     "time": "1.30-3.30",
     "room": "CR-4"
   },
   {
     "day": "Saturday",
-    "subject": "EC135",
-    "courseCode": "EC135",
+    "subject": "Sampadan Prakriya aur Saaj -Sajja",
+    "courseCode": "GE308",
     "time": "1.30-3.30",
-    "room": "CR-6"
+    "room": "CR-5"
   },
   {
     "day": "Saturday",
-    "subject": "Reading Gendered Power in Dystopia",
-    "courseCode": "GE003",
+    "subject": "India 1700-1857",
+    "courseCode": "HS409",
     "time": "1.30-3.30",
-    "room": "WS-1A"
+    "room": "CR-10"
   },
   {
     "day": "Saturday",
-    "subject": "Indian History through Literature",
-    "courseCode": "GE908",
-    "time": "1.30-3.30",
-    "room": "SSR-1"
-  },
-  {
-    "day": "Saturday",
-    "subject": "Basics of Performance Making",
-    "courseCode": "GE918",
-    "time": "1.30-3.30",
-    "room": "SSR-2"
-  },
-  {
-    "day": "Saturday",
-    "subject": "Sanjhi Sanskriti aur Hindustani Kavita",
-    "courseCode": "GE304",
-    "time": "1.30-3.30",
-    "room": "SSR-3"
-  },
-  {
-    "day": "Saturday",
-    "subject": "Macroeconomics-1 A",
-    "courseCode": "EC106",
+    "subject": "Community Engagement Services D",
+    "courseCode": "CES",
     "time": "1.30-3.30",
     "room": "N-4"
   },
   {
     "day": "Saturday",
-    "subject": "Human Cognition A",
-    "courseCode": "PS702",
+    "subject": "Public Administration",
+    "courseCode": "PO609",
+    "time": "1.30-3.30",
+    "room": "N-5"
+  },
+  {
+    "day": "Saturday",
+    "subject": "Community Engagement Services C",
+    "courseCode": "CES",
     "time": "1.30-3.30",
     "room": "NL-2"
   },
   {
     "day": "Saturday",
-    "subject": "Human Cognition B",
-    "courseCode": "PS702",
-    "time": "1.30-3.30",
-    "room": "CR-11"
-  },
-  {
-    "day": "Saturday",
-    "subject": "Methods in Psychology A",
-    "courseCode": "PS706",
+    "subject": "Community Engagement Services B",
+    "courseCode": "CES",
     "time": "1.30-3.30",
     "room": "301"
-  },
-  {
-    "day": "Saturday",
-    "subject": "Methods in Psychology B",
-    "courseCode": "PS706",
-    "time": "1.30-3.30",
-    "room": "308"
-  },
-  {
-    "day": "Saturday",
-    "subject": "Hindi Sahitya Itihas ki rooprekha",
-    "courseCode": "AE047",
-    "time": "3.30-5.30",
-    "room": "CR-4"
-  },
-  {
-    "day": "Saturday",
-    "subject": "Business Communication I",
-    "courseCode": "SE005",
-    "time": "3.30-5.30",
-    "room": "CR-5"
-  },
-  {
-    "day": "Saturday",
-    "subject": "Clinical Case Study Method A",
-    "courseCode": "PS711",
-    "time": "3.30-5.30",
-    "room": "301"
-  },
-  {
-    "day": "Saturday",
-    "subject": "Clinical Case Study Method B",
-    "courseCode": "PS711",
-    "time": "3.30-5.30",
-    "room": "308"
   }
 ]

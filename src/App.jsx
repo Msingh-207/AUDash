@@ -11,7 +11,7 @@ import * as storage from './storage.js'
 
 const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
 const DAY_ITEMS = DAYS.map((d) => ({ id: d, name: d, short: d.slice(0, 3) }))
-const SEMESTER_ITEMS = [1, 3, 5, 7].map((n) => ({ id: n, name: `Sem ${n}`, title: `Semester ${n}` }))
+const SEMESTER_ITEMS = [2, 4, 6, 8].map((n) => ({ id: n, name: `Sem ${n}`, title: `Semester ${n}` }))
 
 const todayName = () => new Date().toLocaleDateString('en-US', { weekday: 'long' })
 // No classes on Sunday, so open Monday's timetable instead.

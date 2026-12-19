@@ -1,572 +1,452 @@
 [
   {
-    "subjectCode": "AEC2 - NSUS1AE001",
-    "subjectName": "English for Academic Purposes",
-    "semester": 1
+    "subjectCode": "NSUS1HS402",
+    "subjectName": "Ancient Societies",
+    "semester": 2
   },
   {
-    "subjectCode": "AEC1-NSUS1AE006, AE007",
-    "subjectName": "Hindi (Vyaharik / Madhyamik)",
-    "semester": 1
-  },
-  {
-    "subjectCode": "NSUS1SE001",
-    "subjectName": "English Proficiency Course",
-    "semester": 1
+    "subjectCode": "NSUS1HS403",
+    "subjectName": "Early India",
+    "semester": 2
   },
   {
     "subjectCode": "NSUS1SE002",
     "subjectName": "IT Networking Fundamentals",
-    "semester": 1
+    "semester": 2
   },
   {
-    "subjectCode": "ASUS1SE008",
-    "subjectName": "IASTN",
-    "semester": 1
+    "subjectCode": "NSUS1SE004",
+    "subjectName": "Language Through Literature",
+    "semester": 2
   },
   {
-    "subjectCode": "ASUS1SE009",
-    "subjectName": "Introduction to C Language",
-    "semester": 1
+    "subjectCode": "NSUS1AE001 (A,B,C,D)",
+    "subjectName": "English for Academic Purposes",
+    "semester": 2
   },
   {
-    "subjectCode": "ASUS1VA001",
-    "subjectName": "Reading Mahabharata",
-    "semester": 1
+    "subjectCode": "NSUS1CES (A,B,C)",
+    "subjectName": "Community Engagement Services",
+    "semester": 2
   },
   {
-    "subjectCode": "ASUS1VA002",
-    "subjectName": "Foundations of Bharatiya Knowledge System in Indian Political Philosophy and Ethical Consciousness",
-    "semester": 1
+    "subjectCode": "NSUS1AE006 (A, B, C, D)",
+    "subjectName": "Vyavaharik Hindi Bhasha",
+    "semester": 2
   },
   {
-    "subjectCode": "DSC1 - NSUS1PS701",
-    "subjectName": "Understanding Self and Personality",
-    "semester": 1
+    "subjectCode": "NSUS1AE008",
+    "subjectName": "Aarambhik Hindi Bhasha",
+    "semester": 2
   },
   {
-    "subjectCode": "DSC2 - NSUS1PS702",
+    "subjectCode": "NSUS1AE041",
+    "subjectName": "Introduction to Gender",
+    "semester": 2
+  },
+  {
+    "subjectCode": "NSUS1AE042",
+    "subjectName": "Introduction to the Social Sciences and Humanities",
+    "semester": 2
+  },
+  {
+    "subjectCode": "NSUS1AE046",
+    "subjectName": "Quantative Methods",
+    "semester": 2
+  },
+  {
+    "subjectCode": "NSUS1AE048",
+    "subjectName": "Sahitya Aur Cinema",
+    "semester": 2
+  },
+  {
+    "subjectCode": "NSUS1EC102",
+    "subjectName": "Principles of Macroeconomic",
+    "semester": 2
+  },
+  {
+    "subjectCode": "NSUS1EC103",
+    "subjectName": "Mathematical Methods of Economics - 1",
+    "semester": 2
+  },
+  {
+    "subjectCode": "NSUS1PS702 A & B",
     "subjectName": "Human Cognition",
-    "semester": 1
+    "semester": 2
   },
   {
-    "subjectCode": "RSUS1MA501 - DSC",
-    "subjectName": "Introduction to Mathematical Thinking",
-    "semester": 1
+    "subjectCode": "NSUS1PS703 A & B",
+    "subjectName": "History of Psychology",
+    "semester": 2
   },
   {
-    "subjectCode": "RSUS1MA502-DSC",
-    "subjectName": "Calculus",
-    "semester": 1
+    "subjectCode": "NSUS1SC802",
+    "subjectName": "Reading and Writing Sociology",
+    "semester": 2
   },
   {
-    "subjectCode": "RSUS1MA561",
-    "subjectName": "Cyber Security",
-    "semester": 1
-  },
-  {
-    "subjectCode": "NSUS1SC819 - DSC",
-    "subjectName": "Introduction to Sociological Concepts and Thinkers",
-    "semester": 1
-  },
-  {
-    "subjectCode": "NSUS1SC803 - DSC",
+    "subjectCode": "NSUS1SC803",
     "subjectName": "Sociology of India",
-    "semester": 1
+    "semester": 2
   },
   {
-    "subjectCode": "NSUS1HS401 - DSC",
-    "subjectName": "Understanding the Past: Myths, Epics, Chronicles and Histories",
-    "semester": 1
+    "subjectCode": "NSUS1EN202",
+    "subjectName": "Literatures of the Renaissance",
+    "semester": 2
   },
   {
-    "subjectCode": "NSUS1HS402",
-    "subjectName": "Ancient Societies",
-    "semester": 1
+    "subjectCode": "NSUS1EN203",
+    "subjectName": "The Romantic Age",
+    "semester": 2
   },
   {
-    "subjectCode": "NSUS1EN201: DSC 1",
-    "subjectName": "Literatures of the Indian Subcontinent",
-    "semester": 1
+    "subjectCode": "NSUS1MA502",
+    "subjectName": "Analysis I",
+    "semester": 2
   },
   {
-    "subjectCode": "NSUS1PO601 - DSC",
-    "subjectName": "Understanding Political Theory",
-    "semester": 1
+    "subjectCode": "NSUS1MA503",
+    "subjectName": "Algebra I",
+    "semester": 2
   },
   {
-    "subjectCode": "NSUS1PO631 - DSC",
-    "subjectName": "Colonialism and Nationalism in India",
-    "semester": 1
+    "subjectCode": "NSUS1PO602 (A & B)",
+    "subjectName": "Indian Constitution",
+    "semester": 2
   },
   {
-    "subjectCode": "NSUS1EC101 - DSC1",
-    "subjectName": "Mathematics for Economics",
-    "semester": 1
+    "subjectCode": "NSUS1PO603 (A & B)",
+    "subjectName": "Politics in India",
+    "semester": 2
   },
   {
-    "subjectCode": "NSUS1EC102-DSC2",
-    "subjectName": "Statistics for Economics",
-    "semester": 1
+    "subjectCode": "NSUS1HS407",
+    "subjectName": "Medieval India 2",
+    "semester": 4
   },
   {
-    "subjectCode": "NSUS1EN202: DSC 2",
+    "subjectCode": "NSUS1HS408",
+    "subjectName": "Early Modern World",
+    "semester": 4
+  },
+  {
+    "subjectCode": "NSUS1HS409",
+    "subjectName": "India 1700-1857",
+    "semester": 4
+  },
+  {
+    "subjectCode": "NSUS1SC807",
+    "subjectName": "Caste in Contemporary India",
+    "semester": 4
+  },
+  {
+    "subjectCode": "NSUS1SC808",
+    "subjectName": "Religion and Society",
+    "semester": 4
+  },
+  {
+    "subjectCode": "NSUS1SC809",
+    "subjectName": "Gender and Society",
+    "semester": 4
+  },
+  {
+    "subjectCode": "NSUS1EC109",
+    "subjectName": "Econometrics-I",
+    "semester": 4
+  },
+  {
+    "subjectCode": "NSUS1EC107",
+    "subjectName": "Microeconomics-II",
+    "semester": 4
+  },
+  {
+    "subjectCode": "NSUS1EC108",
+    "subjectName": "Macroeconomics-II",
+    "semester": 4
+  },
+  {
+    "subjectCode": "NSUS1EN207",
+    "subjectName": "Folk, Oral, Indigenous, Popular Cultures",
+    "semester": 4
+  },
+  {
+    "subjectCode": "NSUS1EN208",
+    "subjectName": "Genres of Fiction",
+    "semester": 4
+  },
+  {
+    "subjectCode": "NSUS1EN209",
     "subjectName": "Understanding Poetry",
-    "semester": 1
+    "semester": 4
   },
   {
-    "subjectCode": "ENM001",
-    "subjectName": "Language, Learning, and the Learner",
-    "semester": 1
+    "subjectCode": "NSUS1MA507",
+    "subjectName": "Probabilty and Statistics",
+    "semester": 4
   },
   {
-    "subjectCode": "SWSUS1SE010",
-    "subjectName": "Soft Skills",
-    "semester": 1
+    "subjectCode": "NSUS1MA508",
+    "subjectName": "Analysis III",
+    "semester": 4
   },
   {
-    "subjectCode": "SWSUS1SE010",
-    "subjectName": "Soft Skills",
-    "semester": 3
+    "subjectCode": "NSUS1MA509",
+    "subjectName": "Algebra III",
+    "semester": 4
   },
   {
-    "subjectCode": "SWSUS1SE011",
-    "subjectName": "English at the workplace",
-    "semester": 3
+    "subjectCode": "NSUS1PS707 (A & B)",
+    "subjectName": "Understanding Childhood",
+    "semester": 4
   },
   {
-    "subjectCode": "SWSUS1SE012",
-    "subjectName": "Communication and Business Correspondence",
-    "semester": 3
+    "subjectCode": "NSUS1PS708",
+    "subjectName": "Experiments in Psychology",
+    "semester": 4
   },
   {
-    "subjectCode": "NSUS1AEO44",
-    "subjectName": "Logic & Reasoning",
-    "semester": 3
+    "subjectCode": "NSUS1PS709",
+    "subjectName": "Understanding Abnormality",
+    "semester": 4
   },
   {
-    "subjectCode": "NSUS1AE009",
-    "subjectName": "Environment: Issues and Challenges (EIC)",
-    "semester": 3
+    "subjectCode": "NSUS1PO607",
+    "subjectName": "Indian Political Thought",
+    "semester": 4
   },
   {
-    "subjectCode": "NSUS1SE005",
-    "subjectName": "Business Communication I",
-    "semester": 3
+    "subjectCode": "NSUS1PO608 (A & B)",
+    "subjectName": "International Relations",
+    "semester": 4
   },
   {
-    "subjectCode": "NSUS1AE047",
-    "subjectName": "Hindi Sahitya Itihas ki rooprekha",
-    "semester": 3
+    "subjectCode": "NSUS1PO609",
+    "subjectName": "Public Administration",
+    "semester": 4
   },
   {
-    "subjectCode": "NSUS1GE004",
-    "subjectName": "Gendered Lives in Performance",
-    "semester": 3
+    "subjectCode": "NSUS1GE008",
+    "subjectName": "Understanding Ambedkar",
+    "semester": 4
   },
   {
-    "subjectCode": "DSC4 - NSUS1PS704",
-    "subjectName": "Social Psychology",
-    "semester": 3
+    "subjectCode": "NSUS1GE303",
+    "subjectName": "Bhartiya evam Vishwa Sahitya",
+    "semester": 4
   },
   {
-    "subjectCode": "DSC5 - NSUS1PS705",
-    "subjectName": "Statistics",
-    "semester": 3
-  },
-  {
-    "subjectCode": "DSC6 - NSUS1PS706",
-    "subjectName": "Methods in Psychology",
-    "semester": 3
-  },
-  {
-    "subjectCode": "DSC4-NSUS1MA504",
-    "subjectName": "Numerical Analysis",
-    "semester": 3
-  },
-  {
-    "subjectCode": "DSC5-NSUS1MA505",
-    "subjectName": "Analysis II",
-    "semester": 3
-  },
-  {
-    "subjectCode": "DSC6-NSUS1MA506",
-    "subjectName": "Algebra II",
-    "semester": 3
-  },
-  {
-    "subjectCode": "NSUS1SC804 - DSC",
-    "subjectName": "Conceptualising Rural and Urban Societies",
-    "semester": 3
-  },
-  {
-    "subjectCode": "NSUS1SC805 - DSC",
-    "subjectName": "Marriage, Kinship and Family Forms",
-    "semester": 3
-  },
-  {
-    "subjectCode": "NSUS1SC806 - DSC",
-    "subjectName": "Politics, Law and Society",
-    "semester": 3
-  },
-  {
-    "subjectCode": "NSUS1HS404 - DSC",
-    "subjectName": "Medieval India 1",
-    "semester": 3
-  },
-  {
-    "subjectCode": "NSUS1HS405 - DSC",
-    "subjectName": "Medieval World",
-    "semester": 3
-  },
-  {
-    "subjectCode": "NSUS1HS406 - DSC",
-    "subjectName": "Delhi in History",
-    "semester": 3
-  },
-  {
-    "subjectCode": "DSC 4: NSUS1EN204",
-    "subjectName": "The Epic",
-    "semester": 3
-  },
-  {
-    "subjectCode": "DSC 5: NSUS1EN205",
-    "subjectName": "American Literature",
-    "semester": 3
-  },
-  {
-    "subjectCode": "DSC 6: NSUS1EN206",
-    "subjectName": "Introduction to Drama",
-    "semester": 3
-  },
-  {
-    "subjectCode": "NSUS1PO604 -DSC",
-    "subjectName": "Western Political Thought",
-    "semester": 3
-  },
-  {
-    "subjectCode": "NSUS1PO605 - DSC",
-    "subjectName": "State Politics in India",
-    "semester": 3
-  },
-  {
-    "subjectCode": "NSUS1PO606 - DSC",
-    "subjectName": "Comparative Government and Politics",
-    "semester": 3
-  },
-  {
-    "subjectCode": "NSUS1GEPO1 - GE",
-    "subjectName": "Globalization and Politics",
-    "semester": 3
-  },
-  {
-    "subjectCode": "NSUS1EC104 -DSC",
-    "subjectName": "Statistical Methods for Economics",
-    "semester": 3
-  },
-  {
-    "subjectCode": "NSUS1EC105 -DSC",
-    "subjectName": "Microeconomics-1",
-    "semester": 3
-  },
-  {
-    "subjectCode": "NSUS1EC106 - DSC",
-    "subjectName": "Macroeconomics-1",
-    "semester": 3
-  },
-  {
-    "subjectCode": "NSUS1GE908",
-    "subjectName": "Indian History through Literature",
-    "semester": 5
-  },
-  {
-    "subjectCode": "NSUS1GE003",
-    "subjectName": "Reading Gendered Power in Dystopia",
-    "semester": 5
+    "subjectCode": "NSUS1GE005",
+    "subjectName": "Being a Girl: Representing Girlhoods, Issues of Culture, Conflict and Power",
+    "semester": 4
   },
   {
     "subjectCode": "NSUS1GE918",
     "subjectName": "Basics of Performance Making",
-    "semester": 5
+    "semester": 4
   },
   {
-    "subjectCode": "NSUS1GE304",
-    "subjectName": "Sanjhi Sanskriti aur Hindustani Kavita",
-    "semester": 5
+    "subjectCode": "NSUS1GE912",
+    "subjectName": "Film, History, Society",
+    "semester": 4
   },
   {
-    "subjectCode": "DSC10 - NSUS1PS710",
-    "subjectName": "Psychology for India",
-    "semester": 5
+    "subjectCode": "NSUS1AEO49",
+    "subjectName": "Sahitya Ki Samajh",
+    "semester": 4
   },
   {
-    "subjectCode": "DSC11 - NSUS1PS711",
-    "subjectName": "Clinical Case Study Method",
-    "semester": 5
+    "subjectCode": "NSUS1AE009 (A, B & C)",
+    "subjectName": "Environment: Issues and Challenges",
+    "semester": 4
   },
   {
-    "subjectCode": "DSE1 - NSUS1PS731",
-    "subjectName": "Psychology in Action",
-    "semester": 5
+    "subjectCode": "NSUS1AE044",
+    "subjectName": "Logic and Reasoning",
+    "semester": 4
   },
   {
-    "subjectCode": "DSE2 - NSUS1PS732",
-    "subjectName": "Neuropsychology Through Clinical Cases",
-    "semester": 5
+    "subjectCode": "NSUS1SE006",
+    "subjectName": "Approaches and Theories of Language Learning",
+    "semester": 4
   },
   {
-    "subjectCode": "DSC10-NSUS1MA510",
-    "subjectName": "Ordinary Differential Equations",
-    "semester": 5
+    "subjectCode": "NSUS1SE003",
+    "subjectName": "Introduction to Cyber Security",
+    "semester": 4
   },
   {
-    "subjectCode": "DSC11-NSUS1MA540",
-    "subjectName": "Advanced Analysis",
-    "semester": 5
+    "subjectCode": "NSUS1EC115",
+    "subjectName": "Indian Economy",
+    "semester": 6
   },
   {
-    "subjectCode": "DSE1-NSUS1MA541",
-    "subjectName": "Mathematical Modelling",
-    "semester": 5
+    "subjectCode": "NSUS1EC113",
+    "subjectName": "Econometrics-2",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1SC810 - DSC",
-    "subjectName": "Sociological Theory-I",
-    "semester": 5
+    "subjectCode": "NSUS1EC135",
+    "subjectName": "Issues in Social Policy",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1SC811 - DSC",
-    "subjectName": "Social Movements",
-    "semester": 5
+    "subjectCode": "NSUS1EC134",
+    "subjectName": "Game Theory",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1SC832 - DSE",
-    "subjectName": "Food and Society",
-    "semester": 5
+    "subjectCode": "NSUS1EC136",
+    "subjectName": "Monetary Economics",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1SC831 - DSE",
-    "subjectName": "Sociology of Work",
-    "semester": 5
+    "subjectCode": "NSUS1MA511",
+    "subjectName": "Linear Optimization and Application",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1HS410 - DSC",
-    "subjectName": "Modern India",
-    "semester": 5
+    "subjectCode": "NSUS1MA515",
+    "subjectName": "Number Theory and Cryptography",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1HS411 - DSC",
-    "subjectName": "Modern and Post Modern World",
-    "semester": 5
+    "subjectCode": "NSUS1MA539",
+    "subjectName": "Advanced Algebra",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1HS432 - DSE",
-    "subjectName": "Society and Economy of Medieval India",
-    "semester": 5
+    "subjectCode": "NSUS1MA542",
+    "subjectName": "Partial Differetial Equations",
+    "semester": 6
   },
   {
-    "subjectCode": "DSC 10: SUS1EN210",
-    "subjectName": "Modernism",
-    "semester": 5
+    "subjectCode": "NSUS1SC812",
+    "subjectName": "Sociological Theory II",
+    "semester": 6
   },
   {
-    "subjectCode": "DSC 11: NSUS1EN211",
-    "subjectName": "Literary Theory",
-    "semester": 5
+    "subjectCode": "NSUS1SC813",
+    "subjectName": "Academic Reading and Writing for Sociology",
+    "semester": 6
   },
   {
-    "subjectCode": "DSE 1: NSUS1EN231",
-    "subjectName": "Indian and World Literatures",
-    "semester": 5
+    "subjectCode": "NSUS1SC833",
+    "subjectName": "Engendering Peace and Justice Studies in South Asia",
+    "semester": 6
   },
   {
-    "subjectCode": "DSE 2: NSUS1EN232",
-    "subjectName": "Issues of Gender in Indian Literary Texts",
-    "semester": 5
+    "subjectCode": "NSUS1SC834",
+    "subjectName": "Sociology of Disaster and Risk Mitigation",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1PO610 - DSC",
-    "subjectName": "India's Foreign Policy",
-    "semester": 5
+    "subjectCode": "NSUS1EN212",
+    "subjectName": "Literature and Cinema",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1PO611 - DSC",
-    "subjectName": "Public Policy",
-    "semester": 5
+    "subjectCode": "NSUS1EN213",
+    "subjectName": "Postcolonial Literatures",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1PO631, DSE",
-    "subjectName": "Colonialism and Nationalism in India",
-    "semester": 5
+    "subjectCode": "NSUS1EN233",
+    "subjectName": "Written for Children and Young Adult",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1PO632, DSE",
-    "subjectName": "Party Politics in India",
-    "semester": 5
+    "subjectCode": "NSUS1EN234",
+    "subjectName": "Modern Movements in Arts",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1GE001 - GE",
-    "subjectName": "Feminism: Theory and Practice",
-    "semester": 5
+    "subjectCode": "NSUS1EN235",
+    "subjectName": "Literary Translation in India: Process, Poetics and Politics",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1EC111 - DSC",
-    "subjectName": "Public Economics: Theory and Policy",
-    "semester": 5
+    "subjectCode": "NSUS1HS412",
+    "subjectName": "Contemporary India, 1947-1992",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1EC112 - DSC",
-    "subjectName": "Development Economics",
-    "semester": 5
+    "subjectCode": "NSUS1HS413",
+    "subjectName": "Wars and Revolutions in Twentieth Century",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1EC131 - DSE",
-    "subjectName": "Money, Banking and Finance",
-    "semester": 5
+    "subjectCode": "NSUS1HS433",
+    "subjectName": "Caste and Indian Modernity",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1GE913",
-    "subjectName": "School, Schooling and Education",
-    "semester": 7
-  },
-  {
-    "subjectCode": "NSUS1GE310",
-    "subjectName": "Bhartiya katha Sahitya evam anya Gadya Vidhayen (GE Hindi)",
-    "semester": 7
-  },
-  {
-    "subjectCode": "DSC15 - NSUS1PS715",
-    "subjectName": "Community Mental Health",
-    "semester": 7
-  },
-  {
-    "subjectCode": "RM (DSC16) - NSUS1PS716",
-    "subjectName": "Advanced Research Methods in Psychology",
-    "semester": 7
-  },
-  {
-    "subjectCode": "DSE4 - NSUS1PS734",
-    "subjectName": "Psychosocial Perspectives in Education",
-    "semester": 7
-  },
-  {
-    "subjectCode": "DSE5 - NSUS1PS735",
-    "subjectName": "Understanding love from psychosocial perspectives",
-    "semester": 7
-  },
-  {
-    "subjectCode": "NSUS1SC814 - DSC",
-    "subjectName": "Culture, Identity and Society",
-    "semester": 7
-  },
-  {
-    "subjectCode": "NSUS1SC815 - DSC",
-    "subjectName": "‘Methods and Techniques in Sociology’",
-    "semester": 7
-  },
-  {
-    "subjectCode": "NSUS1SC835 - DSE",
-    "subjectName": "Economy and Society",
-    "semester": 7
-  },
-  {
-    "subjectCode": "NSUS1HS414 - DSC",
-    "subjectName": "Reading and Academic Writing in Historical Study",
-    "semester": 7
-  },
-  {
-    "subjectCode": "NSUS1HS436 - DSE",
-    "subjectName": "Protests, Resistance and Movements in Colonial India",
-    "semester": 7
+    "subjectCode": "NSUS1HS434",
+    "subjectName": "Decolonisation in History",
+    "semester": 6
   },
   {
     "subjectCode": "NSUS1HS435",
     "subjectName": "Introduction to Indian Art and Architecture",
-    "semester": 7
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1HS433",
-    "subjectName": "Histories of Caste: Hierarchy, Identity and Resistance in South Asia",
-    "semester": 7
+    "subjectCode": "NSUS1PO612 (A & B)",
+    "subjectName": "International Governance and Institutions",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1HS437 - DSC (RM)",
-    "subjectName": "Theories and Methods in the Study of History",
-    "semester": 7
+    "subjectCode": "NSUS1PO613",
+    "subjectName": "Research Methods",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1EN215 - DSC",
-    "subjectName": "Theories of Marginality",
-    "semester": 7
+    "subjectCode": "NSUS1PO633",
+    "subjectName": "Social and Political Movements in Contemporary India",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1EN236 - DSE",
-    "subjectName": "Understanding Cinema",
-    "semester": 7
+    "subjectCode": "NSUS1PS712",
+    "subjectName": "Psychological Testing",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1EN237 - DSE",
-    "subjectName": "Reading Crime Fiction",
-    "semester": 7
+    "subjectCode": "NSUS1PS713",
+    "subjectName": "Counselling",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1EN238 - DSE",
-    "subjectName": "Introduction to Cultural studies",
-    "semester": 7
+    "subjectCode": "NSUS1PS714",
+    "subjectName": "Organizational Behaviour",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1EN216 - RM (DSC)",
-    "subjectName": "Introduction to Research Methods",
-    "semester": 7
+    "subjectCode": "NSUS1PS733",
+    "subjectName": "Critical Developmental Psychology",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1PO614 -DSC",
-    "subjectName": "Introduction to Global International Relations: Non-Western Perspective",
-    "semester": 7
+    "subjectCode": "NSUS1GE006",
+    "subjectName": "Masculinities: Some critical sites",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1PO634 -DSE",
-    "subjectName": "Citizenship in the Contemporary World",
-    "semester": 7
+    "subjectCode": "NSU1GE308",
+    "subjectName": "Sampadan Prakriya aur Saaj -Sajja",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1PO636 -DSE",
-    "subjectName": "Peace and Conflict Studies",
-    "semester": 7
+    "subjectCode": "NSUS1GEPO4",
+    "subjectName": "Dispora and Migration",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1PO635 -DSE",
-    "subjectName": "Democracy, Governance and Development: The Indian Experience",
-    "semester": 7
+    "subjectCode": "NSUS1HN336",
+    "subjectName": "Swadhinta aandolan evm vaicharik jagat",
+    "semester": 6
   },
   {
-    "subjectCode": "NSUS1PO615 - DSC",
-    "subjectName": "Research Methods for Political Science",
-    "semester": 7
-  },
-  {
-    "subjectCode": "NSUS1EC115 - DSC",
-    "subjectName": "International trade",
-    "semester": 7
-  },
-  {
-    "subjectCode": "NSUS1EC138 - DSE",
-    "subjectName": "Economics of Regulation",
-    "semester": 7
-  },
-  {
-    "subjectCode": "NSUS1EC121 - DSC (RM)",
-    "subjectName": "Research Methods in Economics",
-    "semester": 7
-  },
-  {
-    "subjectCode": "NSUS1EC140 - DSE",
-    "subjectName": "Financial Economics",
-    "semester": 7
-  },
-  {
-    "subjectCode": "NSUS1EC139-DSE",
-    "subjectName": "Theory of Industrial Organization",
-    "semester": 7
+    "subjectCode": "NSUS1GE919",
+    "subjectName": "Introduction Dance movement analysis",
+    "semester": 6
   }
 ]
